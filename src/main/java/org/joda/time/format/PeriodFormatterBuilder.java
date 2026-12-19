@@ -1254,10 +1254,9 @@ public class PeriodFormatterBuilder {
             int sourceLength = periodStr.length();
             for (int pos = position; pos < sourceLength; pos++) {
                 for (String text : iSuffixesSortedDescByLength) {
-                    if (periodStr.regionMatches(true, pos, text, 0, text.length())) {
-                        if (!matchesOtherAffix(text.length(), periodStr, pos)) {
-                            return pos;
-                        }
+                    if (periodStr.regionMatches(true, pos, text, 0, text.length())
+                            && !matchesOtherAffix(text.length(), periodStr, pos)) {
+                        return pos;
                     }
                 }
             }
