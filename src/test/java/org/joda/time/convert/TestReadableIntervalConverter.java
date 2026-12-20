@@ -117,7 +117,7 @@ public class TestReadableIntervalConverter extends TestCase {
         assertEquals(123, m.getMillis());
     }
 
-    public void testSetIntoPeriod_Object2() throws Exception {
+    public void testSetIntoPeriod_Object2() {
         Interval i = new Interval(100L, 223L);
         MutablePeriod m = new MutablePeriod(PeriodType.millis());
         ReadableIntervalConverter.INSTANCE.setInto(m, i, CopticChronology.getInstance());
