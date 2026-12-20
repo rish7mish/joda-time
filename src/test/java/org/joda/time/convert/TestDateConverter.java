@@ -86,7 +86,7 @@ public class TestDateConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetInstantMillis_Object_Chronology() throws Exception {
+    public void testGetInstantMillis_Object_Chronology() {
         Date date = new Date(123L);
         long millis = DateConverter.INSTANCE.getInstantMillis(date, JULIAN);
         assertEquals(123L, millis);
