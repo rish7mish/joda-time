@@ -114,6 +114,7 @@ public class TestDateTimeZone extends TestCase {
             }
             @Override
             public void refresh() {
+                // Intentionally empty: this test zone has no cached data to refresh.
             }
             @Override
             public boolean implies(ProtectionDomain domain, Permission permission) {
@@ -133,6 +134,7 @@ public class TestDateTimeZone extends TestCase {
             }
             @Override
             public void refresh() {
+                // Intentionally empty: the static test policy has no state to reload.
             }
         };
     }
@@ -447,6 +449,7 @@ public class TestDateTimeZone extends TestCase {
             }
             @Override
             public void setRawOffset(int offsetMillis) {
+                // Intentionally empty: this test time zone has a fixed raw offset, so changes are ignored.
             }
             @Override
             public int getRawOffset() {
