@@ -876,7 +876,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testEquals() throws Exception {
+    public void testEquals() {
         PeriodType type = PeriodType.dayTime().withMillisRemoved();
         assertEquals(true, type.equals(type));
         assertEquals(true, type.equals(PeriodType.dayTime().withMillisRemoved()));
