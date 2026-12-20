@@ -482,10 +482,6 @@ public class TestDateTimeZoneCutover extends TestCase {
     /** America/New_York cutover from 01:59 to 03:00 on 2007-03-11 */
     private static long CUTOVER_NEW_YORK_SPRING = 1173596400000L;  // 2007-03-11T03:00:00.000-04:00
     private static final DateTimeZone ZONE_NEW_YORK = DateTimeZone.forID("America/New_York");
-//  DateTime x = new DateTime(2007, 1, 1, 0, 0, 0, 0, ZONE_NEW_YORK);
-//  System.out.println(ZONE_NEW_YORK.nextTransition(x.getMillis()));
-//  DateTime y = new DateTime(ZONE_NEW_YORK.nextTransition(x.getMillis()), ZONE_NEW_YORK);
-//  System.out.println(y);
 
     //-----------------------------------------------------------------------
     public void test_NewYorkIsCorrect_Spring() {
