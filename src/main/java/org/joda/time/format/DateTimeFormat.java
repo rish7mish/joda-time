@@ -727,7 +727,7 @@ public class DateTimeFormat {
      * @return the formatter
      */
     private static DateTimeFormatter createFormatterForStyleIndex(int dateStyle, int timeStyle) {
-        int index = ((dateStyle << 2) + dateStyle) + timeStyle;  // (dateStyle * 5 + timeStyle);
+        int index = ((dateStyle << 2) + dateStyle) + timeStyle;
         // Should never happen but do a double check...
         if (index >= cStyleCache.length()) {
             return createDateTimeFormatter(dateStyle, timeStyle);
@@ -735,7 +735,7 @@ public class DateTimeFormat {
         DateTimeFormatter f = cStyleCache.get(index);
         if (f == null) {
             f = createDateTimeFormatter(dateStyle, timeStyle);
-            if (cStyleCache.compareAndSet(index, null, f) == false) {
+            if (!cStyleCache.compareAndSet(index, null, f)) {
                 f = cStyleCache.get(index);
             }
         }
@@ -852,7 +852,7 @@ public class DateTimeFormat {
                     f = DateFormat.getDateTimeInstance(iDateStyle, iTimeStyle, locale);
                     break;
             }
-            if (f instanceof SimpleDateFormat == false) {
+            if (!(f instanceof SimpleDateFormat)) {
                 throw new IllegalArgumentException("No datetime pattern for locale: " + locale);
             }
             return ((SimpleDateFormat) f).toPattern();
