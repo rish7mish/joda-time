@@ -538,7 +538,7 @@ public class TestPeriodType extends TestCase {
         assertEquals(true, type == type2);
     }
 
-    public void testForFields5() throws Exception {
+    public void testForFields5() {
         DurationFieldType[] types = {
             DurationFieldType.centuries(),
             DurationFieldType.months(),
