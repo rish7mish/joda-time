@@ -177,7 +177,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
         DateTimeFieldType[] fields = new DateTimeFieldType[] {
                 DateTimeFieldType.monthOfYear(),
         };
-        int[] values = new int[] {6};
+        int[] values = {6};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, true);
         assertEquals("--06", f.print(new Partial(fields, values)));
