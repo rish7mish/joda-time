@@ -185,7 +185,7 @@ public class TestDateTimeFormatter extends TestCase {
 
     //-----------------------------------------------------------------------
     @SuppressWarnings("deprecation")
-    public void testPrint_builderMethods() throws Exception {
+    public void testPrint_builderMethods() {
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 40, UTC);
         StringBuilder buf = new StringBuilder();
         f.printTo(buf, dt);
