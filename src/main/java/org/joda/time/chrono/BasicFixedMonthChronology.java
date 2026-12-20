@@ -67,12 +67,10 @@ abstract class BasicFixedMonthChronology extends BasicChronology {
         int dayOfYear = getDayOfYear(instant, thisYear);
         int millisOfDay = getMillisOfDay(instant);
 
-        if (dayOfYear > 365) {
+        if (dayOfYear > 365 && !isLeapYear(year)) {
             // Current year is leap, and day is leap.
-            if (!isLeapYear(year)) {
-                // Moving to a non-leap year, leap day doesn't exist.
-                dayOfYear--;
-            }
+            // Moving to a non-leap year, leap day doesn't exist.
+            dayOfYear--;
         }
 
         instant = getYearMonthDayMillis(year, 1, dayOfYear);
