@@ -288,7 +288,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_fullDateTime() throws Exception {
+    public void testForStyle_fullDateTime() {
         DateTimeFormatter f = DateTimeFormat.fullDateTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("FF");
         assertSame(g, f);
