@@ -84,12 +84,12 @@ public class TestReadableInstantConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadableInstant.class, ReadableInstantConverter.INSTANCE.getSupportedType());
     }
 
     //-----------------------------------------------------------------------
-    public void testGetInstantMillis_Object_Chronology() throws Exception {
+    public void testGetInstantMillis_Object_Chronology() {
         assertEquals(123L, ReadableInstantConverter.INSTANCE.getInstantMillis(new Instant(123L), JULIAN));
         assertEquals(123L, ReadableInstantConverter.INSTANCE.getInstantMillis(new DateTime(123L), JULIAN));
         assertEquals(123L, ReadableInstantConverter.INSTANCE.getInstantMillis(new Instant(123L), (Chronology) null));
@@ -97,7 +97,7 @@ public class TestReadableInstantConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetChronology_Object_Zone() throws Exception {
+    public void testGetChronology_Object_Zone() {
         assertEquals(ISO_PARIS, ReadableInstantConverter.INSTANCE.getChronology(new Instant(123L), PARIS));
         assertEquals(ISO_PARIS, ReadableInstantConverter.INSTANCE.getChronology(new DateTime(123L), PARIS));
         assertEquals(ISO, ReadableInstantConverter.INSTANCE.getChronology(new Instant(123L), DateTimeZone.getDefault()));
@@ -116,7 +116,7 @@ public class TestReadableInstantConverter extends TestCase {
         assertEquals(ISO_PARIS, ReadableInstantConverter.INSTANCE.getChronology(mdt, PARIS));
     }
 
-    public void testGetChronology_Object_nullChronology() throws Exception {
+    public void testGetChronology_Object_nullChronology() {
         assertEquals(ISO.withUTC(), ReadableInstantConverter.INSTANCE.getChronology(new Instant(123L), (Chronology) null));
         assertEquals(ISO, ReadableInstantConverter.INSTANCE.getChronology(new DateTime(123L), (Chronology) null));
         
@@ -129,13 +129,13 @@ public class TestReadableInstantConverter extends TestCase {
         assertEquals(ISO, ReadableInstantConverter.INSTANCE.getChronology(mdt, (Chronology) null));
     }
 
-    public void testGetChronology_Object_Chronology() throws Exception {
+    public void testGetChronology_Object_Chronology() {
         assertEquals(JULIAN, ReadableInstantConverter.INSTANCE.getChronology(new Instant(123L), JULIAN));
         assertEquals(JULIAN, ReadableInstantConverter.INSTANCE.getChronology(new DateTime(123L), JULIAN));
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPartialValues() throws Exception {
+    public void testGetPartialValues() {
         TimeOfDay tod = new TimeOfDay();
         int[] expected = ISOChronology.getInstance().get(tod, 12345678L);
         int[] actual = ReadableInstantConverter.INSTANCE.getPartialValues(tod, new Instant(12345678L), ISOChronology.getInstance());
