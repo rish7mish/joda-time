@@ -228,7 +228,7 @@ public class ZoneInfoCompiler {
                     throw new InternalError("Too many time zone ids");
                 }
             }
-            id = ((DateTimeZone)entry.getValue()).getID();
+            id = entry.getValue().getID();
             if (!idToIndex.containsKey(id)) {
                 Short index = Short.valueOf(count);
                 idToIndex.put(id, index);
