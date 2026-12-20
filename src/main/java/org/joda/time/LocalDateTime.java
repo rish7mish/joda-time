@@ -524,7 +524,7 @@ public final class LocalDateTime
         if (iChronology == null) {
             return new LocalDateTime(iLocalMillis, ISOChronology.getInstanceUTC());
         }
-        if (DateTimeZone.UTC.equals(iChronology.getZone()) == false) {
+        if (!DateTimeZone.UTC.equals(iChronology.getZone())) {
             return new LocalDateTime(iLocalMillis, iChronology.withUTC());
         }
         return this;
