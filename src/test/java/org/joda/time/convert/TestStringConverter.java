@@ -362,7 +362,7 @@ public class TestStringConverter extends TestCase {
             StringConverter.INSTANCE.getPeriodType("P2Y6M9D"));
     }
 
-    public void testSetIntoPeriod_Object1() throws Exception {
+    public void testSetIntoPeriod_Object1() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearMonthDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y6M9DT12H24M48S", null);
         assertEquals(2, m.getYears());
