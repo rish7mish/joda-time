@@ -37,7 +37,7 @@ public class TestPartial_Properties extends TestCase {
         DateTimeFieldType.secondOfMinute(),
         DateTimeFieldType.millisOfSecond()
     };
-    private static final int[] VALUES = new int[] {10, 20, 30, 40};
+    private static final int[] VALUES = {10, 20, 30, 40};
     private static final int[] VALUES1 = {1, 2, 3, 4};
     private static final int[] VALUES2 = {5, 6, 7, 8};
 
