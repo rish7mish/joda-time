@@ -569,7 +569,7 @@ public class TestStringConverter extends TestCase {
         } catch (IllegalArgumentException ex) {}
     }
 
-    public void testSetIntoIntervalEx_Object_Chronology5() throws Exception {
+    public void testSetIntoIntervalEx_Object_Chronology5() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         try {
             StringConverter.INSTANCE.setInto(m, "P1Y/P2Y", null);
