@@ -694,7 +694,7 @@ public abstract class DateTimeZone implements Serializable {
 
         int hours = offset / DateTimeConstants.MILLIS_PER_HOUR;
         FormatUtils.appendPaddedInteger(buf, hours, 2);
-        offset -= hours * (int) DateTimeConstants.MILLIS_PER_HOUR;
+        offset -= hours * DateTimeConstants.MILLIS_PER_HOUR;
 
         int minutes = offset / DateTimeConstants.MILLIS_PER_MINUTE;
         buf.append(':');
@@ -1056,11 +1056,10 @@ public abstract class DateTimeZone implements Serializable {
         // adjust instantLocal using the estimate and recalc the offset
         int offset = getOffset(instantLocal - offsetLocal);
         // if the offsets differ, we must be near a DST boundary
-        if (offsetLocal != offset) {
+        if (offsetLocal != offset && (strict || offsetLocal < 0)) {
             // if strict then always check if in DST gap
             // otherwise only check if zone in Western hemisphere (as the
             // value of offset is already correct for Eastern hemisphere)
-            if (strict || offsetLocal < 0) {
                 // determine if we are in the DST gap
                 long nextLocal = nextTransition(instantLocal - offsetLocal);
                 if (nextLocal == (instantLocal - offsetLocal)) {
@@ -1082,7 +1081,6 @@ public abstract class DateTimeZone implements Serializable {
                         offset = offsetLocal;
                     }
                 }
-            }
         }
         // check for overflow
         long instantUTC = instantLocal - offset;
@@ -1174,7 +1172,6 @@ public abstract class DateTimeZone implements Serializable {
           return earlierOrLater ? instant + diff : instant;
         }
     }
-//    System.out.println(new DateTime(transitionStart, DateTimeZone.UTC) + " " + new DateTime(transitionStart, this));
 
     //-----------------------------------------------------------------------
     /**
