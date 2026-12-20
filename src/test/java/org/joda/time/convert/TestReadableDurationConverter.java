@@ -107,7 +107,7 @@ public class TestReadableDurationConverter extends TestCase {
             ReadableDurationConverter.INSTANCE.getPeriodType(new Duration(123L)));
     }
 
-    public void testSetInto_Object() throws Exception {
+    public void testSetInto_Object() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearMonthDayTime());
         ReadableDurationConverter.INSTANCE.setInto(m, new Duration(
             3L * DateTimeConstants.MILLIS_PER_DAY +
