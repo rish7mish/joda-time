@@ -772,7 +772,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
         DateTimeFieldType[] fields = new DateTimeFieldType[] {
                 DateTimeFieldType.minuteOfHour(),
         };
-        int[] values = new int[] {20};
+        int[] values = {20};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, true);
         assertEquals("-20", f.print(new Partial(fields, values)));
