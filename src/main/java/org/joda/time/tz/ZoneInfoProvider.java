@@ -251,6 +251,7 @@ public class ZoneInfoProvider implements Provider {
                     in.close();
                 }
             } catch (IOException ex) {
+                // ignore failures closing the stream; the zone data has already been read
             }
         }
     }
@@ -271,6 +272,7 @@ public class ZoneInfoProvider implements Provider {
             try {
                 din.close();
             } catch (IOException ex) {
+                // Closing a stream that has already been fully read is best-effort; nothing to recover.
             }
         }
         map.put("UTC", new SoftReference<DateTimeZone>(DateTimeZone.UTC));
