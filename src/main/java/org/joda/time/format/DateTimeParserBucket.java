@@ -378,11 +378,9 @@ public class DateTimeParserBucket {
      * @return true state object is valid and state restored
      */
     public boolean restoreState(Object savedState) {
-        if (savedState instanceof SavedState) {
-            if (((SavedState) savedState).restoreState(this)) {
-                iSavedState = savedState;
-                return true;
-            }
+        if (savedState instanceof SavedState && ((SavedState) savedState).restoreState(this)) {
+            iSavedState = savedState;
+            return true;
         }
         return false;
     }
@@ -439,7 +437,7 @@ public class DateTimeParserBucket {
         int count = iSavedFieldsCount;
         if (iSavedFieldsShared) {
             // clone so that sort does not affect saved state
-            iSavedFields = savedFields = (SavedField[])iSavedFields.clone();
+            iSavedFields = savedFields = iSavedFields.clone();
             iSavedFieldsShared = false;
         }
         sort(savedFields, count);
