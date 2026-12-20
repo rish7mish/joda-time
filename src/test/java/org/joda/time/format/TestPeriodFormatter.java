@@ -104,7 +104,7 @@ public class TestPeriodFormatter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testPrint_bufferMethods() throws Exception {
+    public void testPrint_bufferMethods() {
         Period p = new Period(1, 2, 3, 4, 5, 6, 7, 8);
         StringBuffer buf = new StringBuffer();
         f.printTo(buf, p);
