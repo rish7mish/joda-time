@@ -46,12 +46,7 @@ public class TestYearMonth_Basics extends TestCase {
     private static final Chronology COPTIC_LONDON = CopticChronology.getInstance(LONDON);
     private static final Chronology COPTIC_TOKYO = CopticChronology.getInstance(TOKYO);
     private static final Chronology COPTIC_UTC = CopticChronology.getInstanceUTC();
-//    private static final Chronology ISO_PARIS = ISOChronology.getInstance(PARIS);
-//    private static final Chronology ISO_LONDON = ISOChronology.getInstance(LONDON);
-//    private static final Chronology ISO_TOKYO = ISOChronology.getInstance(TOKYO);
     private static final Chronology ISO_UTC = ISOChronology.getInstanceUTC();
-//    private static final Chronology BUDDHIST_PARIS = BuddhistChronology.getInstance(PARIS);
-//    private static final Chronology BUDDHIST_LONDON = BuddhistChronology.getInstance(LONDON);
     private static final Chronology BUDDHIST_TOKYO = BuddhistChronology.getInstance(TOKYO);
     private static final Chronology BUDDHIST_UTC = BuddhistChronology.getInstanceUTC();
     
@@ -237,11 +232,11 @@ public class TestYearMonth_Basics extends TestCase {
         assertEquals(+1, test3.compareTo(test1));
         assertEquals(0, test3.compareTo(test2));
         
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.monthOfYear(),
         };
-        int[] values = new int[] {2005, 6};
+        int[] values = {2005, 6};
         Partial p = new Partial(types, values);
         assertEquals(0, test1.compareTo(p));
         try {
