@@ -434,7 +434,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals("-08:00", zone.getID());
     }
 
-    public void testFromTimeZoneInvalid() throws Exception {
+    public void testFromTimeZoneInvalid() {
         TimeZone jdkZone = new TimeZone() {
             private static final long serialVersionUID = 1L;
             @Override
