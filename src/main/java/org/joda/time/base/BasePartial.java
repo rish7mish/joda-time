@@ -235,7 +235,7 @@ public abstract class BasePartial
      */
     @Override
     public int[] getValues() {
-        return (int[]) iValues.clone();
+        return iValues.clone();
     }
 
     /**
