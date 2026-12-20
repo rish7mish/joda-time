@@ -1094,12 +1094,10 @@ public final class GJChronology extends AssembledChronology {
                 }
             } else {
                 instant = iJulianField.add(instant, value);
-                if (instant >= iCutover) {
-                    // Only adjust if gap fully crossed.
-                    if (instant - iGapDuration >= iCutover) {
-                        // no special handling for year zero as cutover always after year zero
-                        instant = julianToGregorian(instant);
-                    }
+                // Only adjust if gap fully crossed.
+                if (instant >= iCutover && instant - iGapDuration >= iCutover) {
+                    // no special handling for year zero as cutover always after year zero
+                    instant = julianToGregorian(instant);
                 }
             }
             return instant;
