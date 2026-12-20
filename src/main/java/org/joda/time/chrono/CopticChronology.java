@@ -235,7 +235,7 @@ public final class CopticChronology extends BasicFixedMonthChronology {
         }
         
         long millis = (relativeYear * 365L + leapYears)
-            * (long)DateTimeConstants.MILLIS_PER_DAY;
+            * DateTimeConstants.MILLIS_PER_DAY;
 
         // Adjust to account for difference between 1687-01-01 and 1686-04-23.
 
