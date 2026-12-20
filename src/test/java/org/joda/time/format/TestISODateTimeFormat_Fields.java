@@ -1064,7 +1064,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testForFields_datetime_DH() {
-        DateTimeFieldType[] fields = new DateTimeFieldType[] {
+        DateTimeFieldType[] fields = {
                 DateTimeFieldType.dayOfMonth(),
                 DateTimeFieldType.hourOfDay(),
         };
