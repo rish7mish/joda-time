@@ -1060,10 +1060,9 @@ public class PeriodFormatterBuilder {
         public int parse(String periodStr, int position) {
             String text = iText;
             int textLength = text.length();
-            if (periodStr.regionMatches(true, position, text, 0, textLength)) {
-                if (!matchesOtherAffix(textLength, periodStr, position)) {
-                    return position + textLength;
-                }
+            if (periodStr.regionMatches(true, position, text, 0, textLength)
+                    && !matchesOtherAffix(textLength, periodStr, position)) {
+                return position + textLength;
             }
             return ~position;
         }
