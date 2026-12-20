@@ -537,7 +537,7 @@ public class PeriodType implements Serializable {
         }
         PeriodType type = standard();
         List<DurationFieldType> list = new ArrayList<DurationFieldType>(Arrays.asList(types));
-        if (list.remove(DurationFieldType.years()) == false) {
+        if (!list.remove(DurationFieldType.years())) {
             type = type.withYearsRemoved();
         }
         if (!list.remove(DurationFieldType.months())) {
