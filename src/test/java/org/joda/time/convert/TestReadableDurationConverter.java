@@ -92,22 +92,22 @@ public class TestReadableDurationConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadableDuration.class, ReadableDurationConverter.INSTANCE.getSupportedType());
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDurationMillis_Object() throws Exception {
+    public void testGetDurationMillis_Object() {
         assertEquals(123L, ReadableDurationConverter.INSTANCE.getDurationMillis(new Duration(123L)));
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         assertEquals(PeriodType.standard(),
             ReadableDurationConverter.INSTANCE.getPeriodType(new Duration(123L)));
     }
 
-    public void testSetInto_Object() throws Exception {
+    public void testSetInto_Object() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearMonthDayTime());
         ReadableDurationConverter.INSTANCE.setInto(m, new Duration(
             3L * DateTimeConstants.MILLIS_PER_DAY +
