@@ -84,12 +84,12 @@ public class TestCalendarConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(Calendar.class, CalendarConverter.INSTANCE.getSupportedType());
     }
 
     //-----------------------------------------------------------------------
-    public void testGetInstantMillis_Object_Chronology() throws Exception {
+    public void testGetInstantMillis_Object_Chronology() {
         GregorianCalendar cal = new GregorianCalendar();
         cal.setTime(new Date(123L));
         assertEquals(123L, CalendarConverter.INSTANCE.getInstantMillis(cal, JULIAN));
@@ -163,13 +163,13 @@ public class TestCalendarConverter extends TestCase {
         }
     }
 
-    public void testGetChronology_Object_Chronology() throws Exception {
+    public void testGetChronology_Object_Chronology() {
         GregorianCalendar cal = new GregorianCalendar(TimeZone.getTimeZone("Europe/Paris"));
         assertEquals(JULIAN, CalendarConverter.INSTANCE.getChronology(cal, JULIAN));
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPartialValues() throws Exception {
+    public void testGetPartialValues() {
         GregorianCalendar cal = new GregorianCalendar();
         cal.setTime(new Date(12345678L));
         TimeOfDay tod = new TimeOfDay();
