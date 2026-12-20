@@ -232,7 +232,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
                 DateTimeFieldType.year(),
                 DateTimeFieldType.monthOfYear(),
         };
-        int[] values = new int[] {2005, 6};
+        int[] values = {2005, 6};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, true);
         assertEquals("2005-06", f.print(new Partial(fields, values)));
