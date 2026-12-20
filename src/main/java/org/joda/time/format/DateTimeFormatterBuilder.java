@@ -348,7 +348,7 @@ public class DateTimeFormatterBuilder {
      */
     public DateTimeFormatterBuilder appendOptional(DateTimeParser parser) {
         checkParser(parser);
-        InternalParser[] parsers = new InternalParser[] {DateTimeParserInternalParser.of(parser), null};
+        InternalParser[] parsers = {DateTimeParserInternalParser.of(parser), null};
         return append0(null, new MatchingParser(parsers));
     }
 
