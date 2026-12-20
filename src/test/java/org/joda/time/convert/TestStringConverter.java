@@ -263,7 +263,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(PARIS, test.getZone());
     }
 
-    public void testGetDateTime5() throws Exception {
+    public void testGetDateTime5() {
         DateTime test = new DateTime("2004-06-09T12:24:48.501+02:00", JulianChronology.getInstance(PARIS));
         assertEquals(2004, test.getYear());
         assertEquals(6, test.getMonthOfYear());
