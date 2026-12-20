@@ -403,14 +403,12 @@ public class DateTimeZoneBuilder {
     private boolean addTransition(ArrayList<Transition> transitions, Transition tr) {
         int size = transitions.size();
         if (size == 0) {
-//            System.out.println("Adding   " + tr);
             transitions.add(tr);
             return true;
         }
 
         Transition last = transitions.get(size - 1);
         if (!tr.isTransitionFrom(last)) {
-//            System.out.println("Rejected " + tr);
             return false;
         }
 
@@ -427,14 +425,10 @@ public class DateTimeZoneBuilder {
 
         if (newLocal != lastLocal) {
             transitions.add(tr);
-//            System.out.println("Adding   " + tr);
             return true;
         }
         Transition previous = transitions.remove(size - 1);
         Transition adjusted = tr.withMillis(previous.getMillis());
-//        System.out.println("Current  " + tr);
-//        System.out.println("Previous " + previous);
-//        System.out.println("Adjusted " + adjusted);
         return addTransition(transitions, adjusted);
     }
 
@@ -488,9 +482,9 @@ public class DateTimeZoneBuilder {
     private static final class OfYear {
         static OfYear readFrom(DataInput in) throws IOException {
             return new OfYear((char)in.readUnsignedByte(),
-                              (int)in.readUnsignedByte(),
-                              (int)in.readByte(),
-                              (int)in.readUnsignedByte(),
+                              in.readUnsignedByte(),
+                              in.readByte(),
+                              in.readUnsignedByte(),
                               in.readBoolean(),
                               (int)readMillis(in));
         }
@@ -692,7 +686,7 @@ public class DateTimeZoneBuilder {
                 next = setDayOfMonth(chrono, next);
             } catch (IllegalArgumentException e) {
                 if (iMonthOfYear == 2 && iDayOfMonth == 29) {
-                    while (chrono.year().isLeap(next) == false) {
+                    while (!chrono.year().isLeap(next)) {
                         next = chrono.year().add(next, 1);
                     }
                     next = setDayOfMonth(chrono, next);
@@ -711,7 +705,7 @@ public class DateTimeZoneBuilder {
                 prev = setDayOfMonth(chrono, prev);
             } catch (IllegalArgumentException e) {
                 if (iMonthOfYear == 2 && iDayOfMonth == 29) {
-                    while (chrono.year().isLeap(prev) == false) {
+                    while (!chrono.year().isLeap(prev)) {
                         prev = chrono.year().add(prev, -1);
                     }
                     prev = setDayOfMonth(chrono, prev);
@@ -1520,8 +1514,7 @@ public class DateTimeZoneBuilder {
                 }
             }
 
-            if (tailZone != null) {
-                if (tailZone.iStartRecurrence.getNameKey()
+            if (tailZone != null && tailZone.iStartRecurrence.getNameKey()
                     .equals(tailZone.iEndRecurrence.getNameKey())) {
                     if (ZoneInfoLogger.verbose()) {
                         System.out.println("Fixing duplicate recurrent name key - " +
@@ -1540,7 +1533,6 @@ public class DateTimeZoneBuilder {
                             tailZone.iStartRecurrence,
                             tailZone.iEndRecurrence.renameAppend("-Summer"));
                     }
-                }
             }
             
             return new PrecalculatedZone
