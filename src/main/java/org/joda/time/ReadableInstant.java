@@ -95,19 +95,6 @@ public interface ReadableInstant extends Comparable<ReadableInstant> {
 
     //-----------------------------------------------------------------------
     // Method is no longer defined here as that would break generic backwards compatibility
-//    /**
-//     * Compares this object with the specified object for ascending
-//     * millisecond instant order. This ordering is inconsistent with
-//     * equals, as it ignores the Chronology.
-//     * <p>
-//     * All ReadableInstant instances are accepted.
-//     *
-//     * @param readableInstant  a readable instant to check against
-//     * @return negative value if this is less, 0 if equal, or positive value if greater
-//     * @throws NullPointerException if the object is null
-//     * @throws ClassCastException if the object type is not supported
-//     */
-//    int compareTo(ReadableInstant readableInstant);
 
     //-----------------------------------------------------------------------
     /**
