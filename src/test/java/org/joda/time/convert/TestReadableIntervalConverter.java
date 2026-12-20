@@ -155,7 +155,7 @@ public class TestReadableIntervalConverter extends TestCase {
         assertEquals(GJChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object3() throws Exception {
+    public void testSetIntoInterval_Object3() {
         MutableInterval i = new MutableInterval(0L, 123L) {
             @Override
             public Chronology getChronology() {
