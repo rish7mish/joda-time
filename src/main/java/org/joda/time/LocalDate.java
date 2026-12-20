@@ -1028,7 +1028,7 @@ public final class LocalDate
         if (check.isBefore(this)) {
             // DST gap (no midnight)
             // move forward in units of one hour until date correct
-            while (check.equals(this) == false) {
+            while (!check.equals(this)) {
                 date.setTime(date.getTime() + 3600000);
                 check = LocalDate.fromDateFields(date);
             }
