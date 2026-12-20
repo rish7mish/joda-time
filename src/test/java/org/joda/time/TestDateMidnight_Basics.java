@@ -78,8 +78,6 @@ public class TestDateMidnight_Basics extends TestCase {
             (y2002days + 31L + 28L + 31L + 30L + 31L + 9L -1L) * DateTimeConstants.MILLIS_PER_DAY;
     private long TEST_TIME_NOW_LONDON =
             TEST_TIME_NOW_UTC - DateTimeConstants.MILLIS_PER_HOUR;
-//    private long TEST_TIME_NOW_PARIS =
-//            TEST_TIME_NOW_UTC - 2*DateTimeConstants.MILLIS_PER_HOUR;
             
     // 2002-04-05
     private long TEST_TIME1_UTC =
