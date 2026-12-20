@@ -1262,7 +1262,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals(zone, result);
     }
 
-    public void testCommentParse() throws Exception {
+    public void testCommentParse() {
         // A bug in ZoneInfoCompiler's handling of comments broke Europe/Athens
         // after 1980. This test is included to make sure it doesn't break again.
 
