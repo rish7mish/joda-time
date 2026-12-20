@@ -75,10 +75,6 @@ public class TestLocalDate_Basics extends TestCase {
     private long TEST_TIME_NOW =
             (31L + 28L + 31L + 30L + 31L + 9L -1L) * DateTimeConstants.MILLIS_PER_DAY;
             
-//    private long TEST_TIME1 =
-//        (31L + 28L + 31L + 6L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//        + 12L * DateTimeConstants.MILLIS_PER_HOUR
-//        + 24L * DateTimeConstants.MILLIS_PER_MINUTE;
 //        
 //    private long TEST_TIME2 =
 //        (365L + 31L + 28L + 31L + 30L + 7L -1L) * DateTimeConstants.MILLIS_PER_DAY
