@@ -532,13 +532,6 @@ public final class IslamicChronology extends BasicChronology {
     public static class LeapYearPatternType implements Serializable {
         /** Serialization lock */
         private static final long serialVersionUID = 26581275372698L;
-//        /** Leap year raw data encoded into bits. */
-//        private static final int[][] LEAP_YEARS = {
-//            {2, 5, 7, 10, 13, 15, 18, 21, 24, 26, 29},  // 623158436
-//            {2, 5, 7, 10, 13, 16, 18, 21, 24, 26, 29},  // 623191204
-//            {2, 5, 8, 10, 13, 16, 19, 21, 24, 27, 29},  // 690562340
-//            {0, 2, 5, 8, 11, 13, 16, 19, 21, 24, 27},   // 153692453
-//        };
         
         /** The index. */
         final byte index;
