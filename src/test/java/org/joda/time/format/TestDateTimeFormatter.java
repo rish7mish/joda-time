@@ -162,7 +162,7 @@ public class TestDateTimeFormatter extends TestCase {
 
     //-----------------------------------------------------------------------
     @SuppressWarnings("deprecation")
-    public void testPrint_bufferMethods() throws Exception {
+    public void testPrint_bufferMethods() {
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 40, UTC);
         StringBuffer buf = new StringBuffer();
         f.printTo(buf, dt);
@@ -185,7 +185,7 @@ public class TestDateTimeFormatter extends TestCase {
 
     //-----------------------------------------------------------------------
     @SuppressWarnings("deprecation")
-    public void testPrint_builderMethods() throws Exception {
+    public void testPrint_builderMethods() {
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 40, UTC);
         StringBuilder buf = new StringBuilder();
         f.printTo(buf, dt);
@@ -230,7 +230,7 @@ public class TestDateTimeFormatter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testPrint_appendableMethods() throws Exception {
+    public void testPrint_appendableMethods() {
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 40, UTC);
         StringBuilder buf = new StringBuilder();
         f.printTo(buf, dt);
