@@ -103,7 +103,7 @@ public class TestReadableIntervalConverter extends TestCase {
             ReadableIntervalConverter.INSTANCE.getPeriodType(i));
     }
 
-    public void testSetIntoPeriod_Object1() throws Exception {
+    public void testSetIntoPeriod_Object1() {
         Interval i = new Interval(100L, 223L);
         MutablePeriod m = new MutablePeriod(PeriodType.millis());
         ReadableIntervalConverter.INSTANCE.setInto(m, i, null);
