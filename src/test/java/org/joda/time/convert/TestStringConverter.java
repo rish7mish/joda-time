@@ -545,7 +545,7 @@ public class TestStringConverter extends TestCase {
         } catch (IllegalArgumentException ex) {}
     }
 
-    public void testSetIntoIntervalEx_Object_Chronology2() throws Exception {
+    public void testSetIntoIntervalEx_Object_Chronology2() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         try {
             StringConverter.INSTANCE.setInto(m, "/", null);
