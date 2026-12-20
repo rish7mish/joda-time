@@ -348,7 +348,7 @@ public class DateTimeFormatterBuilder {
      */
     public DateTimeFormatterBuilder appendOptional(DateTimeParser parser) {
         checkParser(parser);
-        InternalParser[] parsers = new InternalParser[] {DateTimeParserInternalParser.of(parser), null};
+        InternalParser[] parsers = {DateTimeParserInternalParser.of(parser), null};
         return append0(null, new MatchingParser(parsers));
     }
 
@@ -1350,7 +1350,6 @@ public class DateTimeFormatterBuilder {
                 } else {
                     value = Integer.parseInt(text.subSequence(position, position += length).toString());
                 }
-//                value = Integer.parseInt(text.subSequence(position, position += length).toString());
             } else {
                 int i = position;
                 if (negative || positive) {
@@ -2017,7 +2016,7 @@ public class DateTimeFormatterBuilder {
             if (iMaxFields == 1) {
                 return;
             }
-            displayOffset -= hours * (int)DateTimeConstants.MILLIS_PER_HOUR;
+            displayOffset -= hours * DateTimeConstants.MILLIS_PER_HOUR;
             if (displayOffset == 0 && iMinFields <= 1) {
                 return;
             }
@@ -2303,10 +2302,8 @@ public class DateTimeFormatterBuilder {
             parseLookup = (parseLookup != null ? parseLookup : DateTimeUtils.getDefaultTimeZoneNames());
             String matched = null;
             for (String name : parseLookup.keySet()) {
-                if (csStartsWith(text, position, name)) {
-                    if (matched == null || name.length() > matched.length()) {
-                        matched = name;
-                    }
+                if (csStartsWith(text, position, name) && (matched == null || name.length() > matched.length())) {
+                    matched = name;
                 }
             }
             if (matched != null) {
@@ -2403,10 +2400,8 @@ public class DateTimeFormatterBuilder {
             String best = null;
             for (int i = 0; i < suffixSet.size(); i++) {
                 String suffix = suffixSet.get(i);
-                if (csStartsWith(text, pos, suffix)) {
-                    if (best == null || suffix.length() > best.length()) {
-                        best = suffix;
-                    }
+                if (csStartsWith(text, pos, suffix) && (best == null || suffix.length() > best.length())) {
+                    best = suffix;
                 }
             }
             // if found then store, else fail
