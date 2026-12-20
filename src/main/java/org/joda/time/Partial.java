@@ -270,7 +270,7 @@ public final class Partial
         
         iTypes = (DateTimeFieldType[]) types.clone();
         chronology.validate(this, values);
-        iValues = (int[]) values.clone();
+        iValues = values.clone();
     }
 
     /**
