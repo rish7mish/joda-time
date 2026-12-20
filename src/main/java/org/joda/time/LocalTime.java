@@ -629,7 +629,7 @@ public final class LocalTime
         if (type == null) {
             return false;
         }
-        if (isSupported(type.getDurationType()) == false) {
+        if (!isSupported(type.getDurationType())) {
             return false;
         }
         DurationFieldType range = type.getRangeDurationType();
