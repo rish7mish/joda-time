@@ -51,6 +51,7 @@ public class TestDateTimeFieldType extends TestCase {
 
     @Override
     protected void tearDown() throws Exception {
+        // No per-test resources need releasing, so nothing to clean up.
     }
 
     //-----------------------------------------------------------------------
