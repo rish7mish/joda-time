@@ -488,7 +488,7 @@ public class DateTimeZoneBuilder {
     private static final class OfYear {
         static OfYear readFrom(DataInput in) throws IOException {
             return new OfYear((char)in.readUnsignedByte(),
-                              (int)in.readUnsignedByte(),
+                              in.readUnsignedByte(),
                               in.readByte(),
                               in.readUnsignedByte(),
                               in.readBoolean(),
