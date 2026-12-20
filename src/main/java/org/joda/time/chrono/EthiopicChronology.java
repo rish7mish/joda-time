@@ -234,7 +234,7 @@ public final class EthiopicChronology extends BasicFixedMonthChronology {
         }
         
         long millis = (relativeYear * 365L + leapYears)
-            * (long)DateTimeConstants.MILLIS_PER_DAY;
+            * DateTimeConstants.MILLIS_PER_DAY;
 
         // Adjust to account for difference between 1963-01-01 and 1962-04-23.
 
