@@ -133,7 +133,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
                 DateTimeFieldType.dayOfMonth(),
                 DateTimeFieldType.monthOfYear(),
         };
-        int[] values = new int[] {2005, 6, 25};
+        int[] values = {2005, 6, 25};
         List types = new ArrayList(Arrays.asList(dupFields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, true);
         assertEquals("2005-06-25", f.print(new Partial(fields, values)));
