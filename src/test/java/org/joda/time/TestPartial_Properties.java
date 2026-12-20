@@ -39,7 +39,7 @@ public class TestPartial_Properties extends TestCase {
     };
     private static final int[] VALUES = new int[] {10, 20, 30, 40};
     private static final int[] VALUES1 = new int[] {1, 2, 3, 4};
-    private static final int[] VALUES2 = new int[] {5, 6, 7, 8};
+    private static final int[] VALUES2 = {5, 6, 7, 8};
 
 //    private long TEST_TIME_NOW =
 //        10L * DateTimeConstants.MILLIS_PER_HOUR
