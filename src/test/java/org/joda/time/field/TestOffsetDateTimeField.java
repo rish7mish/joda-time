@@ -392,9 +392,6 @@ public class TestOffsetDateTimeField extends TestCase {
     }
 
     //------------------------------------------------------------------------
-//    public abstract DurationField getDurationField();
-//
-//    public abstract DurationField getRangeDurationField();
 
     public void test_isLeap_long() {
         OffsetDateTimeField field = new MockOffsetDateTimeField();
