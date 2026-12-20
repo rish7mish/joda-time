@@ -163,7 +163,7 @@ public class TestCalendarConverter extends TestCase {
         }
     }
 
-    public void testGetChronology_Object_Chronology() throws Exception {
+    public void testGetChronology_Object_Chronology() {
         GregorianCalendar cal = new GregorianCalendar(TimeZone.getTimeZone("Europe/Paris"));
         assertEquals(JULIAN, CalendarConverter.INSTANCE.getChronology(cal, JULIAN));
     }
