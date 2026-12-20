@@ -97,7 +97,7 @@ public class TestReadableIntervalConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         Interval i = new Interval(100L, 223L);
         assertEquals(PeriodType.standard(),
             ReadableIntervalConverter.INSTANCE.getPeriodType(i));
