@@ -105,7 +105,7 @@ public class TestDateConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPartialValues() throws Exception {
+    public void testGetPartialValues() {
         TimeOfDay tod = new TimeOfDay();
         int[] expected = COPTIC.get(tod, 12345678L);
         int[] actual = DateConverter.INSTANCE.getPartialValues(tod, new Date(12345678L), COPTIC);
