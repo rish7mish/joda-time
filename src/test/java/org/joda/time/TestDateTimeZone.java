@@ -133,6 +133,7 @@ public class TestDateTimeZone extends TestCase {
             }
             @Override
             public void refresh() {
+                // Intentionally empty: the static test policy has no state to reload.
             }
         };
     }
