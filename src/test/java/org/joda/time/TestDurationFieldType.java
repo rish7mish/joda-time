@@ -47,10 +47,12 @@ public class TestDurationFieldType extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // Intentionally empty: this test class needs no per-test fixture to set up.
     }
 
     @Override
     protected void tearDown() throws Exception {
+        // Intentionally empty: this test class holds no per-test resources to release.
     }
 
     //-----------------------------------------------------------------------
