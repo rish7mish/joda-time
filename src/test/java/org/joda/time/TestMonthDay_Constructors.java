@@ -93,7 +93,7 @@ public class TestMonthDay_Constructors extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testFactory_FromCalendarFields() throws Exception {
+    public void testFactory_FromCalendarFields() {
         GregorianCalendar cal = new GregorianCalendar(1970, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         MonthDay expected = new MonthDay(2, 3);
