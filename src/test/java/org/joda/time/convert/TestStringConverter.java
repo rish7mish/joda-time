@@ -215,7 +215,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(base, test);
     }
 
-    public void testGetDateTime1() throws Exception {
+    public void testGetDateTime1() {
         DateTime test = new DateTime("2004-06-09T12:24:48.501+01:00");
         assertEquals(2004, test.getYear());
         assertEquals(6, test.getMonthOfYear());
