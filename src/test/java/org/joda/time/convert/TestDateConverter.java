@@ -81,7 +81,7 @@ public class TestDateConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(Date.class, DateConverter.INSTANCE.getSupportedType());
     }
 
