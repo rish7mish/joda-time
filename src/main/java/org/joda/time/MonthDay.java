@@ -76,7 +76,7 @@ public final class MonthDay
     private static final long serialVersionUID = 2954560699050434609L;
 
     /** The singleton set of field types */
-    private static final DateTimeFieldType[] FIELD_TYPES = new DateTimeFieldType[] {
+    private static final DateTimeFieldType[] FIELD_TYPES = {
         DateTimeFieldType.monthOfYear(),
         DateTimeFieldType.dayOfMonth(), };
 
