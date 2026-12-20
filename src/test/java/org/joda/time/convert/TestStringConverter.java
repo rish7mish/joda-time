@@ -529,7 +529,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(BuddhistChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology8() throws Exception {
+    public void testSetIntoInterval_Object_Chronology8() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2003-08-09T+06:00/2004-06-09T+07:00", BuddhistChronology.getInstance(EIGHT));
         assertEquals(new DateTime(2003, 8, 9, 0, 0, 0, 0, BuddhistChronology.getInstance(SIX)).withZone(EIGHT), m.getStart());
