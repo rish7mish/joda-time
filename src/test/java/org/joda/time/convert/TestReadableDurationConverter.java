@@ -102,7 +102,7 @@ public class TestReadableDurationConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         assertEquals(PeriodType.standard(),
             ReadableDurationConverter.INSTANCE.getPeriodType(new Duration(123L)));
     }
