@@ -881,7 +881,7 @@ public final class LocalDateTime
                 check = LocalDateTime.fromCalendarFields(calendar);
             }
             // move back in units of one second until date wrong
-            while (check.isBefore(this) == false) {
+            while (!check.isBefore(this)) {
                 calendar.setTimeInMillis(calendar.getTimeInMillis() - 1000);
                 check = LocalDateTime.fromCalendarFields(calendar);
             }
