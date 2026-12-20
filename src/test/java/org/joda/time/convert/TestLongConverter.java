@@ -110,7 +110,7 @@ public class TestLongConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDurationMillis_Object() throws Exception {
+    public void testGetDurationMillis_Object() {
         assertEquals(123L, LongConverter.INSTANCE.getDurationMillis(new Long(123L)));
     }
 
