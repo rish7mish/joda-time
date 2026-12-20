@@ -258,7 +258,7 @@ public class TestTimeOfDay_Basics extends TestCase {
         assertEquals(+1, test3.compareTo(test1));
         assertEquals(0, test3.compareTo(test2));
         
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.hourOfDay(),
             DateTimeFieldType.minuteOfHour(),
             DateTimeFieldType.secondOfMinute(),
