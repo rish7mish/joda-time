@@ -150,7 +150,7 @@ public class TestAbstractPartial extends TestCase {
     //-----------------------------------------------------------------------
     static class MockPartial extends AbstractPartial {
         
-        int[] val = new int[] {1970, 1};
+        int[] val = {1970, 1};
         
         MockPartial() {
             super();
