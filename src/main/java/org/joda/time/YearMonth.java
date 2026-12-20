@@ -72,7 +72,7 @@ public final class YearMonth
     /** Serialization version */
     private static final long serialVersionUID = 797544782896179L;
     /** The singleton set of field types */
-    private static final DateTimeFieldType[] FIELD_TYPES = new DateTimeFieldType[] {
+    private static final DateTimeFieldType[] FIELD_TYPES = {
         DateTimeFieldType.year(),
         DateTimeFieldType.monthOfYear(),
     };
@@ -371,7 +371,7 @@ public final class YearMonth
      * @return the resolved object, not null
      */
     private Object readResolve() {
-        if (DateTimeZone.UTC.equals(getChronology().getZone()) == false) {
+        if (!DateTimeZone.UTC.equals(getChronology().getZone())) {
             return new YearMonth(this, getChronology().withUTC());
         }
         return this;
@@ -431,7 +431,7 @@ public final class YearMonth
      */
     @Override
     public DateTimeFieldType[] getFieldTypes() {
-        return (DateTimeFieldType[]) FIELD_TYPES.clone();
+        return FIELD_TYPES.clone();
     }
 
     //-----------------------------------------------------------------------
