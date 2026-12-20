@@ -795,13 +795,11 @@ public final class GJChronology extends AssembledChronology {
                 }
             } else {
                 instant = iJulianField.set(instant, text, locale);
-                if (instant >= iCutover) {
-                    // Only adjust if gap fully crossed.
-                    if (instant - iGapDuration >= iCutover) {
-                        instant = julianToGregorian(instant);
-                    }
-                    // Cannot verify that new value stuck because set may be lenient.
+                // Only adjust if gap fully crossed.
+                if (instant >= iCutover && instant - iGapDuration >= iCutover) {
+                    instant = julianToGregorian(instant);
                 }
+                // Cannot verify that new value stuck because set may be lenient.
             }
             return instant;
         }
