@@ -599,7 +599,7 @@ public class TestPeriodType extends TestCase {
 
     // ensure hash key distribution
     public void testForFields7() throws Exception {
-        DurationFieldType[] types = new DurationFieldType[] {
+        DurationFieldType[] types = {
             DurationFieldType.weeks(),
             DurationFieldType.months(),
         };
