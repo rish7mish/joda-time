@@ -91,7 +91,7 @@ public class TestLongConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetChronology_Object_Zone() throws Exception {
+    public void testGetChronology_Object_Zone() {
         assertEquals(ISO_PARIS, LongConverter.INSTANCE.getChronology(new Long(123L), PARIS));
         assertEquals(ISO, LongConverter.INSTANCE.getChronology(new Long(123L), (DateTimeZone) null));
     }
