@@ -281,7 +281,6 @@ public abstract class DurationField implements Comparable<DurationField> {
 //     * @throws NullPointerException if the object is null
 //     * @throws ClassCastException if the object type is not supported
 //     */
-//    public abstract int compareTo(DurationField durationField);
 
 //    /**
 //     * Returns a localized unit name of this field, using the given value as an
@@ -290,7 +289,6 @@ public abstract class DurationField implements Comparable<DurationField> {
 //     * @param value the duration value to use for selecting a unit name
 //     * @param locale the locale to use for selecting a name, null for default
 //     */
-//    //String getUnitName(long value, Locale locale);
 //
 //    /**
 //     * Returns a localized unit name of this field, using the given value as an
@@ -298,7 +296,6 @@ public abstract class DurationField implements Comparable<DurationField> {
 //     *
 //     * @param value the duration value to use for selecting a unit name
 //     */
-//    //String getUnitName(long value);
 //
 //    /**
 //     * Get the maximum length string returned by getUnitName.
@@ -307,7 +304,6 @@ public abstract class DurationField implements Comparable<DurationField> {
 //     * default
 //     * @return the maximum name length
 //     */
-//    //int getMaximumUnitNameLength(Locale locale);
 
     //------------------------------------------------------------------------
     /**
