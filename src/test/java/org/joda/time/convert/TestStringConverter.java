@@ -398,7 +398,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(34, m.getMillis());
     }        
 
-    public void testSetIntoPeriod_Object4() throws Exception {
+    public void testSetIntoPeriod_Object4() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearWeekDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y4W3DT12H24M.056S", null);
         assertEquals(2, m.getYears());
