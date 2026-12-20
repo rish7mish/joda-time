@@ -1350,7 +1350,6 @@ public class DateTimeFormatterBuilder {
                 } else {
                     value = Integer.parseInt(text.subSequence(position, position += length).toString());
                 }
-//                value = Integer.parseInt(text.subSequence(position, position += length).toString());
             } else {
                 int i = position;
                 if (negative || positive) {
