@@ -114,6 +114,7 @@ public class TestDateTimeZone extends TestCase {
             }
             @Override
             public void refresh() {
+                // Intentionally empty: this test zone has no cached data to refresh.
             }
             @Override
             public boolean implies(ProtectionDomain domain, Permission permission) {
