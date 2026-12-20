@@ -54,17 +54,6 @@ public class TestInterval_Constructors extends TestCase {
     private long TEST_TIME_NOW =
             (y2002days + 31L + 28L + 31L + 30L + 31L + 9L -1L) * DateTimeConstants.MILLIS_PER_DAY;
             
-//    // 2002-04-05
-//    private long TEST_TIME1 =
-//            (y2002days + 31L + 28L + 31L + 5L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//            + 12L * DateTimeConstants.MILLIS_PER_HOUR
-//            + 24L * DateTimeConstants.MILLIS_PER_MINUTE;
-//        
-//    // 2003-05-06
-//    private long TEST_TIME2 =
-//            (y2003days + 31L + 28L + 31L + 30L + 6L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//            + 14L * DateTimeConstants.MILLIS_PER_HOUR
-//            + 28L * DateTimeConstants.MILLIS_PER_MINUTE;
     
     private DateTimeZone originalDateTimeZone = null;
     private TimeZone originalTimeZone = null;
