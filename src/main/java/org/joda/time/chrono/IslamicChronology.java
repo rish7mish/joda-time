@@ -126,10 +126,6 @@ public final class IslamicChronology extends BasicChronology {
     /** The millis of 0001-01-01. */
     private static final long MILLIS_YEAR_1 = -42521587200000L;
                                     //        -42520809600000L;
-//    long start = 0L - 278L * DateTimeConstants.MILLIS_PER_DAY;
-//    long cy = 46L * MILLIS_PER_CYCLE;  // 1381-01-01
-//    long rem = 5L * MILLIS_PER_SHORT_YEAR +
-//            3L * MILLIS_PER_LONG_YEAR;  // 1389-01-01
 
     /** The length of the cycle of leap years. */
     private static final int CYCLE = 30;
@@ -441,11 +437,6 @@ public final class IslamicChronology extends BasicChronology {
             return 12;
         }
         return ((doyZeroBased * 2) / MONTH_PAIR_LENGTH) + 1;
-//        return (int) (doyZeroBased / 29.9f) + 1;
-//        
-//        int monthPairZeroBased = doyZeroBased / MONTH_PAIR_LENGTH;
-//        int monthPairRemainder = doyZeroBased % MONTH_PAIR_LENGTH;
-//        return (monthPairZeroBased * 2) + 1 + (monthPairRemainder >= LONG_MONTH_LENGTH ? 1 : 0);
     }
 
     //-----------------------------------------------------------------------
@@ -532,13 +523,6 @@ public final class IslamicChronology extends BasicChronology {
     public static class LeapYearPatternType implements Serializable {
         /** Serialization lock */
         private static final long serialVersionUID = 26581275372698L;
-//        /** Leap year raw data encoded into bits. */
-//        private static final int[][] LEAP_YEARS = {
-//            {2, 5, 7, 10, 13, 15, 18, 21, 24, 26, 29},  // 623158436
-//            {2, 5, 7, 10, 13, 16, 18, 21, 24, 26, 29},  // 623191204
-//            {2, 5, 8, 10, 13, 16, 19, 21, 24, 27, 29},  // 690562340
-//            {0, 2, 5, 8, 11, 13, 16, 19, 21, 24, 27},   // 153692453
-//        };
         
         /** The index. */
         final byte index;
