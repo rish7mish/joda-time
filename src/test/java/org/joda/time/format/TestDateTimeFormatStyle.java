@@ -313,7 +313,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_shortLongDateTime() throws Exception {
+    public void testForStyle_shortLongDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("SL");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.LONG, UK).format(dt.toDate());
