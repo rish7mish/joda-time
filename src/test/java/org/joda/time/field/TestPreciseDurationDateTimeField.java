@@ -187,7 +187,7 @@ public class TestPreciseDurationDateTimeField extends TestCase {
     }
 
     public void test_add_RP_int_intarray_int() {
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         int[] expected = new int[] {10, 20, 30, 40};
         BaseDateTimeField field = new MockStandardBaseDateTimeField();
         int[] result = field.add(new TimeOfDay(), 2, values, 0);
@@ -236,7 +236,7 @@ public class TestPreciseDurationDateTimeField extends TestCase {
 
     public void test_addWrapField_RP_int_intarray_int() {
         BaseDateTimeField field = new MockPreciseDurationDateTimeField();
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         int[] expected = new int[] {10, 20, 30, 40};
         int[] result = field.addWrapField(new TimeOfDay(), 2, values, 0);
         assertEquals(true, Arrays.equals(result, expected));
@@ -281,7 +281,7 @@ public class TestPreciseDurationDateTimeField extends TestCase {
 
     public void test_set_RP_int_intarray_int() {
         BaseDateTimeField field = new MockPreciseDurationDateTimeField();
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         int[] expected = new int[] {10, 20, 30, 40};
         int[] result = field.set(new TimeOfDay(), 2, values, 30);
         assertEquals(true, Arrays.equals(result, expected));
@@ -322,7 +322,7 @@ public class TestPreciseDurationDateTimeField extends TestCase {
 
     public void test_set_RP_int_intarray_String_Locale() {
         BaseDateTimeField field = new MockPreciseDurationDateTimeField();
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         int[] expected = new int[] {10, 20, 30, 40};
         int[] result = field.set(new TimeOfDay(), 2, values, "30", null);
         assertEquals(true, Arrays.equals(result, expected));
@@ -364,9 +364,6 @@ public class TestPreciseDurationDateTimeField extends TestCase {
     }
 
     //------------------------------------------------------------------------
-//    public abstract DurationField getDurationField();
-//
-//    public abstract DurationField getRangeDurationField();
 
     public void test_isLeap_long() {
         BaseDateTimeField field = new MockPreciseDurationDateTimeField();
