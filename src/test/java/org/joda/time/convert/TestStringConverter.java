@@ -155,7 +155,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(dt.getMillis(), StringConverter.INSTANCE.getInstantMillis("2004-06-09T12:24:48.501", ISO));
     }
 
-    public void testGetInstantMillis_Object_Zone() throws Exception {
+    public void testGetInstantMillis_Object_Zone() {
         DateTime dt = new DateTime(2004, 6, 9, 12, 24, 48, 501, PARIS);
         assertEquals(dt.getMillis(), StringConverter.INSTANCE.getInstantMillis("2004-06-09T12:24:48.501+02:00", ISO_PARIS));
         
