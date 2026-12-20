@@ -129,7 +129,7 @@ public class TestNullConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetChronology_Object_Zone() throws Exception {
+    public void testGetChronology_Object_Zone() {
         assertEquals(ISO_PARIS, NullConverter.INSTANCE.getChronology(null, PARIS));
         assertEquals(ISO, NullConverter.INSTANCE.getChronology(null, (DateTimeZone) null));
     }
