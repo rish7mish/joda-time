@@ -540,7 +540,7 @@ public class PeriodType implements Serializable {
         if (list.remove(DurationFieldType.years()) == false) {
             type = type.withYearsRemoved();
         }
-        if (list.remove(DurationFieldType.months()) == false) {
+        if (!list.remove(DurationFieldType.months())) {
             type = type.withMonthsRemoved();
         }
         if (!list.remove(DurationFieldType.weeks())) {
