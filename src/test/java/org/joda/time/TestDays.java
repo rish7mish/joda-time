@@ -51,6 +51,7 @@ public class TestDays extends TestCase {
 
     @Override
     protected void tearDown() throws Exception {
+        // Intentionally empty: TestDays allocates no resources needing teardown.
     }
 
     //-----------------------------------------------------------------------
