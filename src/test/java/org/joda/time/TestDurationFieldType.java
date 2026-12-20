@@ -51,6 +51,7 @@ public class TestDurationFieldType extends TestCase {
 
     @Override
     protected void tearDown() throws Exception {
+        // Intentionally empty: this test class holds no per-test resources to release.
     }
 
     //-----------------------------------------------------------------------
