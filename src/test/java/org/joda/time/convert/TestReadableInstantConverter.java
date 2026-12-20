@@ -84,7 +84,7 @@ public class TestReadableInstantConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadableInstant.class, ReadableInstantConverter.INSTANCE.getSupportedType());
     }
 
