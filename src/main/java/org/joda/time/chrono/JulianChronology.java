@@ -240,7 +240,7 @@ public final class JulianChronology extends BasicGJChronology {
             }
         }
         
-        long millis = (relativeYear * 365L + leapYears) * (long)DateTimeConstants.MILLIS_PER_DAY;
+        long millis = (relativeYear * 365L + leapYears) * DateTimeConstants.MILLIS_PER_DAY;
 
         // Adjust to account for difference between 1968-01-01 and 1969-12-19.
 
