@@ -357,7 +357,7 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         assertEquals(PeriodType.standard(),
             StringConverter.INSTANCE.getPeriodType("P2Y6M9D"));
     }
