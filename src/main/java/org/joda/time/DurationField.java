@@ -304,7 +304,6 @@ public abstract class DurationField implements Comparable<DurationField> {
 //     * default
 //     * @return the maximum name length
 //     */
-//    //int getMaximumUnitNameLength(Locale locale);
 
     //------------------------------------------------------------------------
     /**
