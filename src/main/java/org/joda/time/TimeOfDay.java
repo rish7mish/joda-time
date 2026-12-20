@@ -72,7 +72,7 @@ public final class TimeOfDay
     /** Serialization version */
     private static final long serialVersionUID = 3633353405803318660L;
     /** The singleton set of field types */
-    private static final DateTimeFieldType[] FIELD_TYPES = new DateTimeFieldType[] {
+    private static final DateTimeFieldType[] FIELD_TYPES = {
         DateTimeFieldType.hourOfDay(),
         DateTimeFieldType.minuteOfHour(),
         DateTimeFieldType.secondOfMinute(),
