@@ -402,7 +402,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
         DateTimeFieldType[] fields = new DateTimeFieldType[] {
                 DateTimeFieldType.dayOfWeek(),
         };
-        int[] values = new int[] {5};
+        int[] values = {5};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, true);
         assertEquals("-W-5", f.print(new Partial(fields, values)));
