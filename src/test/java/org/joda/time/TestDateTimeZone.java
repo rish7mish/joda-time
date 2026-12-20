@@ -1301,7 +1301,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals(false, str1.equals(str2));
     }
 
-    public void testPatchedNameKeysGazaHistoric() throws Exception {
+    public void testPatchedNameKeysGazaHistoric() {
         // the tz database does not have unique name keys [1716305]
         DateTimeZone zone = DateTimeZone.forID("Africa/Johannesburg");
         
