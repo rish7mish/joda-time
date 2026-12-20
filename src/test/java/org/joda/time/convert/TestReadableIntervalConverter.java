@@ -132,7 +132,7 @@ public class TestReadableIntervalConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIsReadableInterval_Object_Chronology() throws Exception {
+    public void testIsReadableInterval_Object_Chronology() {
         Interval i = new Interval(1234L, 5678L);
         assertEquals(true, ReadableIntervalConverter.INSTANCE.isReadableInterval(i, null));
     }
