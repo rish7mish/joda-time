@@ -148,7 +148,7 @@ public class TestNullConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDurationMillis_Object() throws Exception {
+    public void testGetDurationMillis_Object() {
         assertEquals(0L, NullConverter.INSTANCE.getDurationMillis(null));
     }
 
