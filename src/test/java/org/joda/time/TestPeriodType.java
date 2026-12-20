@@ -523,7 +523,7 @@ public class TestPeriodType extends TestCase {
     }
 
     public void testForFields4() throws Exception {
-        DurationFieldType[] types = new DurationFieldType[] {
+        DurationFieldType[] types = {
             DurationFieldType.weeks(),
             DurationFieldType.days(),  // adding this makes this test unique, so cache is not pre-populated
             DurationFieldType.months(),
