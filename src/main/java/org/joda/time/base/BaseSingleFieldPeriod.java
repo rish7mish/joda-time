@@ -98,7 +98,7 @@ public abstract class BaseSingleFieldPeriod
                 throw new IllegalArgumentException("ReadablePartial objects must have the same set of fields");
             }
         }
-        if (DateTimeUtils.isContiguous(start) == false) {
+        if (!DateTimeUtils.isContiguous(start)) {
             throw new IllegalArgumentException("ReadablePartial objects must be contiguous");
         }
         Chronology chrono = DateTimeUtils.getChronology(start.getChronology()).withUTC();
@@ -137,7 +137,7 @@ public abstract class BaseSingleFieldPeriod
             int value = period.getValue(i);
             if (value != 0) {
                 DurationField field = period.getFieldType(i).getField(iso);
-                if (field.isPrecise() == false) {
+                if (!field.isPrecise()) {
                     throw new IllegalArgumentException(
                             "Cannot convert period to duration as " + field.getName() +
                             " is not precise in the period " + period);
@@ -303,7 +303,7 @@ public abstract class BaseSingleFieldPeriod
         if (this == period) {
             return true;
         }
-        if (period instanceof ReadablePeriod == false) {
+        if (!(period instanceof ReadablePeriod)) {
             return false;
         }
         ReadablePeriod other = (ReadablePeriod) period;
