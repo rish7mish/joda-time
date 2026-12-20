@@ -230,7 +230,7 @@ public class TestDateTimeFormatter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testPrint_appendableMethods() throws Exception {
+    public void testPrint_appendableMethods() {
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 40, UTC);
         StringBuilder buf = new StringBuilder();
         f.printTo(buf, dt);
