@@ -243,7 +243,7 @@ public class TestMonthDay_Basics extends TestCase {
             DateTimeFieldType.monthOfYear(),
             DateTimeFieldType.dayOfMonth()
         };
-        int[] values = new int[] {6, 6};
+        int[] values = {6, 6};
         Partial p = new Partial(types, values);
         assertEquals(0, test1.compareTo(p));
         try {
