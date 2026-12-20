@@ -81,15 +81,6 @@ public interface ReadableDuration extends Comparable<ReadableDuration> {
 
     //-----------------------------------------------------------------------
     // Method is no longer defined here as that would break generic backwards compatibility
-//    /**
-//     * Compares this duration with the specified duration based on length.
-//     *
-//     * @param obj  a duration to check against
-//     * @return negative value if this is less, 0 if equal, or positive value if greater
-//     * @throws NullPointerException if the object is null
-//     * @throws ClassCastException if the given object is not supported
-//     */
-//    int compareTo(ReadableDuration obj);
 
     /**
      * Is the length of this duration equal to the duration passed in.
