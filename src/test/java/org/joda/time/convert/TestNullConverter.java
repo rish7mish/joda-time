@@ -118,29 +118,29 @@ public class TestNullConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(null, NullConverter.INSTANCE.getSupportedType());
     }
 
     //-----------------------------------------------------------------------
-    public void testGetInstantMillis_Object_Chronology() throws Exception {
+    public void testGetInstantMillis_Object_Chronology() {
         assertEquals(TEST_TIME_NOW, NullConverter.INSTANCE.getInstantMillis(null, JULIAN));
         assertEquals(TEST_TIME_NOW, NullConverter.INSTANCE.getInstantMillis(null, (Chronology) null));
     }
 
     //-----------------------------------------------------------------------
-    public void testGetChronology_Object_Zone() throws Exception {
+    public void testGetChronology_Object_Zone() {
         assertEquals(ISO_PARIS, NullConverter.INSTANCE.getChronology(null, PARIS));
         assertEquals(ISO, NullConverter.INSTANCE.getChronology(null, (DateTimeZone) null));
     }
 
-    public void testGetChronology_Object_Chronology() throws Exception {
+    public void testGetChronology_Object_Chronology() {
         assertEquals(JULIAN, NullConverter.INSTANCE.getChronology(null, JULIAN));
         assertEquals(ISO, NullConverter.INSTANCE.getChronology(null, (Chronology) null));
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPartialValues() throws Exception {
+    public void testGetPartialValues() {
         TimeOfDay tod = new TimeOfDay();
         int[] expected = new int[] {10 + 1, 20, 30, 40}; // now
         int[] actual = NullConverter.INSTANCE.getPartialValues(tod, null, ISOChronology.getInstance());
@@ -148,28 +148,28 @@ public class TestNullConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDurationMillis_Object() throws Exception {
+    public void testGetDurationMillis_Object() {
         assertEquals(0L, NullConverter.INSTANCE.getDurationMillis(null));
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         assertEquals(PeriodType.standard(),
             NullConverter.INSTANCE.getPeriodType(null));
     }
 
-    public void testSetInto_Object() throws Exception {
+    public void testSetInto_Object() {
         MutablePeriod m = new MutablePeriod(PeriodType.millis());
         NullConverter.INSTANCE.setInto(m, null, null);
         assertEquals(0L, m.getMillis());
     }
 
     //-----------------------------------------------------------------------
-    public void testIsReadableInterval_Object_Chronology() throws Exception {
+    public void testIsReadableInterval_Object_Chronology() {
         assertEquals(false, NullConverter.INSTANCE.isReadableInterval(null, null));
     }
 
-    public void testSetInto_Object_Chronology1() throws Exception {
+    public void testSetInto_Object_Chronology1() {
         MutableInterval m = new MutableInterval(1000L, 2000L, GJChronology.getInstance());
         NullConverter.INSTANCE.setInto(m, null, null);
         assertEquals(TEST_TIME_NOW, m.getStartMillis());
@@ -177,7 +177,7 @@ public class TestNullConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetInto_Object_Chronology2() throws Exception {
+    public void testSetInto_Object_Chronology2() {
         MutableInterval m = new MutableInterval(1000L, 2000L, GJChronology.getInstance());
         NullConverter.INSTANCE.setInto(m, null, CopticChronology.getInstance());
         assertEquals(TEST_TIME_NOW, m.getStartMillis());
