@@ -61,15 +61,6 @@ public class TestLocalDateTime_Basics extends TestCase {
     private static final Chronology BUDDHIST_LONDON = BuddhistChronology.getInstance(LONDON);
     private static final Chronology BUDDHIST_TOKYO = BuddhistChronology.getInstance(TOKYO);
 
-//    private long TEST_TIME1 =
-//        (31L + 28L + 31L + 6L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//        + 12L * DateTimeConstants.MILLIS_PER_HOUR
-//        + 24L * DateTimeConstants.MILLIS_PER_MINUTE;
-//
-//    private long TEST_TIME2 =
-//        (365L + 31L + 28L + 31L + 30L + 7L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//        + 14L * DateTimeConstants.MILLIS_PER_HOUR
-//        + 28L * DateTimeConstants.MILLIS_PER_MINUTE;
 
     private int MILLIS_OF_DAY_UTC =
         (int) (10L * DateTimeConstants.MILLIS_PER_HOUR
