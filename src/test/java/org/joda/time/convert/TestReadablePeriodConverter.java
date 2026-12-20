@@ -82,7 +82,7 @@ public class TestReadablePeriodConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadablePeriod.class, ReadablePeriodConverter.INSTANCE.getSupportedType());
     }
 
