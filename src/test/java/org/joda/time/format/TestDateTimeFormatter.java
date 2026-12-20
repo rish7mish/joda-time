@@ -162,7 +162,7 @@ public class TestDateTimeFormatter extends TestCase {
 
     //-----------------------------------------------------------------------
     @SuppressWarnings("deprecation")
-    public void testPrint_bufferMethods() throws Exception {
+    public void testPrint_bufferMethods() {
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 40, UTC);
         StringBuffer buf = new StringBuffer();
         f.printTo(buf, dt);
