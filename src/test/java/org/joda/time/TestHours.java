@@ -51,6 +51,7 @@ public class TestHours extends TestCase {
 
     @Override
     protected void tearDown() throws Exception {
+        // Nothing to release: this test creates no resources that need cleanup.
     }
 
     //-----------------------------------------------------------------------
