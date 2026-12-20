@@ -57,7 +57,6 @@ public class TestLocalDate_Basics extends TestCase {
     private static final Chronology COPTIC_LONDON = CopticChronology.getInstance(LONDON);
     private static final Chronology COPTIC_TOKYO = CopticChronology.getInstance(TOKYO);
     private static final Chronology COPTIC_UTC = CopticChronology.getInstanceUTC();
-//    private static final Chronology ISO_PARIS = ISOChronology.getInstance(PARIS);
     private static final Chronology ISO_LONDON = ISOChronology.getInstance(LONDON);
     private static final Chronology ISO_NEW_YORK = ISOChronology.getInstance(NEW_YORK);
 //    private static final Chronology ISO_UTC = ISOChronology.getInstanceUTC();
