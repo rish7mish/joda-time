@@ -56,7 +56,7 @@ public class TestUTCProvider extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetAvailableIDs() throws Exception {
+    public void testGetAvailableIDs() {
         Provider p = new UTCProvider();
         Set set = p.getAvailableIDs();
         assertEquals(1, set.size());
