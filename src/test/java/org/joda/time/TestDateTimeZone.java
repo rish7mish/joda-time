@@ -1271,7 +1271,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals(1115313015000L, dt.getMillis());
     }
 
-    public void testPatchedNameKeysLondon() throws Exception {
+    public void testPatchedNameKeysLondon() {
         // the tz database does not have unique name keys [1716305]
         DateTimeZone zone = DateTimeZone.forID("Europe/London");
         
