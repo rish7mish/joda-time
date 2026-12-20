@@ -42,10 +42,12 @@ public class TestDateTimeZoneCutover extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // No shared fixture to prepare: each test builds the state it needs.
     }
 
     @Override
     protected void tearDown() throws Exception {
+        // Nothing to release: each test builds its own state, so there is no shared resource to clean up.
     }
 
     //-----------------------------------------------------------------------
