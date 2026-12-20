@@ -41,10 +41,12 @@ public class TestDurationField extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // Intentionally empty: each test builds its own DurationField, so no shared fixture is needed.
     }
 
     @Override
     protected void tearDown() throws Exception {
+        // Intentionally empty: this test creates no shared resources that need cleanup.
     }
 
     //-----------------------------------------------------------------------
