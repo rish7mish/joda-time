@@ -347,7 +347,7 @@ public class TestDateTimeFormatterBuilder extends TestCase {
         assertPrint("+02:30", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_023012));
     }
 
-    public void test_appendTimeZoneOffset_print_min1max3() throws IOException {
+    public void test_appendTimeZoneOffset_print_min1max3() {
         DateTimeFormatter f = new DateTimeFormatterBuilder().appendTimeZoneOffset("Z", true, 1, 3).toFormatter();
         assertPrint("+02", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_0200));
         assertPrint("+02:30:12", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_023012));
