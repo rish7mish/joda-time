@@ -727,7 +727,7 @@ public class DateTimeFormat {
      * @return the formatter
      */
     private static DateTimeFormatter createFormatterForStyleIndex(int dateStyle, int timeStyle) {
-        int index = ((dateStyle << 2) + dateStyle) + timeStyle;  // (dateStyle * 5 + timeStyle);
+        int index = ((dateStyle << 2) + dateStyle) + timeStyle;
         // Should never happen but do a double check...
         if (index >= cStyleCache.length()) {
             return createDateTimeFormatter(dateStyle, timeStyle);
