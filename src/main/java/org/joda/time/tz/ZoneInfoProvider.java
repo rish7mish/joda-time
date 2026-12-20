@@ -251,6 +251,7 @@ public class ZoneInfoProvider implements Provider {
                     in.close();
                 }
             } catch (IOException ex) {
+                // ignore failures closing the stream; the zone data has already been read
             }
         }
     }
