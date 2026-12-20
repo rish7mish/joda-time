@@ -157,7 +157,6 @@ public class TestDateTimeComparator extends TestCase {
      */
     @Override
     protected void tearDown() /* throws Exception */ {
-        // super.tearDown();
         aDateTime = null;
         bDateTime = null;
         //
