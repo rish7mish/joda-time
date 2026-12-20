@@ -522,7 +522,7 @@ public class TestPeriodType extends TestCase {
         assertSameAfterSerialization(type);
     }
 
-    public void testForFields4() throws Exception {
+    public void testForFields4() {
         DurationFieldType[] types = {
             DurationFieldType.weeks(),
             DurationFieldType.days(),  // adding this makes this test unique, so cache is not pre-populated
