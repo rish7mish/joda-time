@@ -44,10 +44,12 @@ public class TestBaseSingleFieldPeriod extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // nothing to set up: each test creates its own fixtures
     }
 
     @Override
     protected void tearDown() throws Exception {
+        // nothing to clean up: this test creates no shared resources needing teardown
     }
 
     //-----------------------------------------------------------------------
