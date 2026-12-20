@@ -65,7 +65,6 @@ public class TestLocalDate_Basics extends TestCase {
     private static final Chronology BUDDHIST_PARIS = BuddhistChronology.getInstance(PARIS);
     private static final Chronology BUDDHIST_LONDON = BuddhistChronology.getInstance(LONDON);
     private static final Chronology BUDDHIST_TOKYO = BuddhistChronology.getInstance(TOKYO);
-//    private static final Chronology BUDDHIST_UTC = BuddhistChronology.getInstanceUTC();
 
     /** Mock zone simulating Asia/Gaza cutover at midnight 2007-04-01 */
     private static long CUTOVER_GAZA = 1175378400000L;
