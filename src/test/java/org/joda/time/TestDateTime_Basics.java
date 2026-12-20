@@ -1326,6 +1326,7 @@ public class TestDateTime_Basics extends TestCase {
             test.property(bad);
             fail();
         } catch (IllegalArgumentException ex) {}
+        // Expected: rejecting the bad property with IllegalArgumentException is the passing outcome.
         try {
             test.property(null);
             fail();
