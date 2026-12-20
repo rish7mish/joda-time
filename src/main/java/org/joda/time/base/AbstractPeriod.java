@@ -184,7 +184,7 @@ public abstract class AbstractPeriod implements ReadablePeriod {
         if (this == period) {
             return true;
         }
-        if (period instanceof ReadablePeriod == false) {
+        if (!(period instanceof ReadablePeriod)) {
             return false;
         }
         ReadablePeriod other = (ReadablePeriod) period;
