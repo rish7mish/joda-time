@@ -158,7 +158,7 @@ public class TestNullConverter extends TestCase {
             NullConverter.INSTANCE.getPeriodType(null));
     }
 
-    public void testSetInto_Object() throws Exception {
+    public void testSetInto_Object() {
         MutablePeriod m = new MutablePeriod(PeriodType.millis());
         NullConverter.INSTANCE.setInto(m, null, null);
         assertEquals(0L, m.getMillis());
