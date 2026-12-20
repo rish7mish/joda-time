@@ -80,7 +80,7 @@ public class TestLongConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(Long.class, LongConverter.INSTANCE.getSupportedType());
     }
 
