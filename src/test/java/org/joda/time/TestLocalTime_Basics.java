@@ -339,13 +339,13 @@ public class TestLocalTime_Basics extends TestCase {
         assertEquals(+1, test3.compareTo(test1));
         assertEquals(0, test3.compareTo(test2));
         
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.hourOfDay(),
             DateTimeFieldType.minuteOfHour(),
             DateTimeFieldType.secondOfMinute(),
             DateTimeFieldType.millisOfSecond(),
         };
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         Partial p = new Partial(types, values);
         assertEquals(0, test1.compareTo(p));
         assertEquals(0, test1.compareTo(new TimeOfDay(10, 20, 30, 40)));
