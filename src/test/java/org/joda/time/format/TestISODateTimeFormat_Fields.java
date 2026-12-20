@@ -769,7 +769,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testForFields_time_M() {
-        DateTimeFieldType[] fields = new DateTimeFieldType[] {
+        DateTimeFieldType[] fields = {
                 DateTimeFieldType.minuteOfHour(),
         };
         int[] values = {20};
