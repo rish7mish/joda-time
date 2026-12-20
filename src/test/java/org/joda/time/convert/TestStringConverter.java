@@ -209,7 +209,7 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDateTime() throws Exception {
+    public void testGetDateTime() {
         DateTime base = new DateTime(2004, 6, 9, 12, 24, 48, 501, PARIS);
         DateTime test = new DateTime(base.toString(), PARIS);
         assertEquals(base, test);
