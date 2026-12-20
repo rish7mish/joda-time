@@ -735,7 +735,7 @@ public class DateTimeFormat {
         DateTimeFormatter f = cStyleCache.get(index);
         if (f == null) {
             f = createDateTimeFormatter(dateStyle, timeStyle);
-            if (cStyleCache.compareAndSet(index, null, f) == false) {
+            if (!cStyleCache.compareAndSet(index, null, f)) {
                 f = cStyleCache.get(index);
             }
         }
