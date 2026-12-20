@@ -177,7 +177,7 @@ public class TestNullConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetInto_Object_Chronology2() throws Exception {
+    public void testSetInto_Object_Chronology2() {
         MutableInterval m = new MutableInterval(1000L, 2000L, GJChronology.getInstance());
         NullConverter.INSTANCE.setInto(m, null, CopticChronology.getInstance());
         assertEquals(TEST_TIME_NOW, m.getStartMillis());
