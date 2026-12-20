@@ -884,7 +884,7 @@ public class TestPeriodType extends TestCase {
         assertEquals(false, type.equals(""));
     }
 
-    public void testHashCode() throws Exception {
+    public void testHashCode() {
         PeriodType type = PeriodType.dayTime().withMillisRemoved();
         assertEquals(type.hashCode(), type.hashCode());
     }
