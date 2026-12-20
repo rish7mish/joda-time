@@ -47,6 +47,7 @@ public class TestDays extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // Intentionally empty: each test needs no shared fixture set up beforehand.
     }
 
     @Override
