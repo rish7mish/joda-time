@@ -86,24 +86,24 @@ public class TestReadableIntervalConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadableInterval.class, ReadableIntervalConverter.INSTANCE.getSupportedType());
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDurationMillis_Object() throws Exception {
+    public void testGetDurationMillis_Object() {
         Interval i = new Interval(100L, 223L);
         assertEquals(123L, ReadableIntervalConverter.INSTANCE.getDurationMillis(i));
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         Interval i = new Interval(100L, 223L);
         assertEquals(PeriodType.standard(),
             ReadableIntervalConverter.INSTANCE.getPeriodType(i));
     }
 
-    public void testSetIntoPeriod_Object1() throws Exception {
+    public void testSetIntoPeriod_Object1() {
         Interval i = new Interval(100L, 223L);
         MutablePeriod m = new MutablePeriod(PeriodType.millis());
         ReadableIntervalConverter.INSTANCE.setInto(m, i, null);
@@ -117,7 +117,7 @@ public class TestReadableIntervalConverter extends TestCase {
         assertEquals(123, m.getMillis());
     }
 
-    public void testSetIntoPeriod_Object2() throws Exception {
+    public void testSetIntoPeriod_Object2() {
         Interval i = new Interval(100L, 223L);
         MutablePeriod m = new MutablePeriod(PeriodType.millis());
         ReadableIntervalConverter.INSTANCE.setInto(m, i, CopticChronology.getInstance());
@@ -132,12 +132,12 @@ public class TestReadableIntervalConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIsReadableInterval_Object_Chronology() throws Exception {
+    public void testIsReadableInterval_Object_Chronology() {
         Interval i = new Interval(1234L, 5678L);
         assertEquals(true, ReadableIntervalConverter.INSTANCE.isReadableInterval(i, null));
     }
 
-    public void testSetIntoInterval_Object1() throws Exception {
+    public void testSetIntoInterval_Object1() {
         Interval i = new Interval(0L, 123L, CopticChronology.getInstance());
         MutableInterval m = new MutableInterval(-1000L, 1000L, BuddhistChronology.getInstance());
         ReadableIntervalConverter.INSTANCE.setInto(m, i, null);
@@ -146,7 +146,7 @@ public class TestReadableIntervalConverter extends TestCase {
         assertEquals(CopticChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object2() throws Exception {
+    public void testSetIntoInterval_Object2() {
         Interval i = new Interval(0L, 123L, CopticChronology.getInstance());
         MutableInterval m = new MutableInterval(-1000L, 1000L, BuddhistChronology.getInstance());
         ReadableIntervalConverter.INSTANCE.setInto(m, i, GJChronology.getInstance());
@@ -155,7 +155,7 @@ public class TestReadableIntervalConverter extends TestCase {
         assertEquals(GJChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object3() throws Exception {
+    public void testSetIntoInterval_Object3() {
         MutableInterval i = new MutableInterval(0L, 123L) {
             @Override
             public Chronology getChronology() {
@@ -169,7 +169,7 @@ public class TestReadableIntervalConverter extends TestCase {
         assertEquals(GJChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object4() throws Exception {
+    public void testSetIntoInterval_Object4() {
         MutableInterval i = new MutableInterval(0L, 123L) {
             @Override
             public Chronology getChronology() {
