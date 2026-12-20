@@ -85,7 +85,7 @@ public class TestConverterSet extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testBigHashtable() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
