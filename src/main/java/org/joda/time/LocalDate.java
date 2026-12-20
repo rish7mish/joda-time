@@ -469,7 +469,7 @@ public final class LocalDate
         if (iChronology == null) {
             return new LocalDate(iLocalMillis, ISOChronology.getInstanceUTC());
         }
-        if (DateTimeZone.UTC.equals(iChronology.getZone()) == false) {
+        if (!DateTimeZone.UTC.equals(iChronology.getZone())) {
             return new LocalDate(iLocalMillis, iChronology.withUTC());
         }
         return this;
@@ -556,7 +556,7 @@ public final class LocalDate
         if (fieldType == null) {
             throw new IllegalArgumentException("The DateTimeFieldType must not be null");
         }
-        if (isSupported(fieldType) == false) {
+        if (!isSupported(fieldType)) {
             throw new IllegalArgumentException("Field '" + fieldType + "' is not supported");
         }
         return fieldType.getField(getChronology()).get(getLocalMillis());
@@ -1028,7 +1028,7 @@ public final class LocalDate
         if (check.isBefore(this)) {
             // DST gap (no midnight)
             // move forward in units of one hour until date correct
-            while (check.equals(this) == false) {
+            while (!check.equals(this)) {
                 date.setTime(date.getTime() + 3600000);
                 check = LocalDate.fromDateFields(date);
             }
@@ -1107,7 +1107,7 @@ public final class LocalDate
         if (fieldType == null) {
             throw new IllegalArgumentException("Field must not be null");
         }
-        if (isSupported(fieldType) == false) {
+        if (!isSupported(fieldType)) {
             throw new IllegalArgumentException("Field '" + fieldType + "' is not supported");
         }
         long instant = fieldType.getField(getChronology()).set(getLocalMillis(), value);
@@ -1136,7 +1136,7 @@ public final class LocalDate
         if (fieldType == null) {
             throw new IllegalArgumentException("Field must not be null");
         }
-        if (isSupported(fieldType) == false) {
+        if (!isSupported(fieldType)) {
             throw new IllegalArgumentException("Field '" + fieldType + "' is not supported");
         }
         if (amount == 0) {
@@ -1432,7 +1432,7 @@ public final class LocalDate
         if (fieldType == null) {
             throw new IllegalArgumentException("The DateTimeFieldType must not be null");
         }
-        if (isSupported(fieldType) == false) {
+        if (!isSupported(fieldType)) {
             throw new IllegalArgumentException("Field '" + fieldType + "' is not supported");
         }
         return new Property(this, fieldType.getField(getChronology()));
