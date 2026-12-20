@@ -96,14 +96,14 @@ public class TestLocalDate_Constructors extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testFactory_fromCalendarFields() throws Exception {
+    public void testFactory_fromCalendarFields() {
         GregorianCalendar cal = new GregorianCalendar(1970, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         LocalDate expected = new LocalDate(1970, 2, 3);
         assertEquals(expected, LocalDate.fromCalendarFields(cal));
     }
 
-    public void testFactory_fromCalendarFields_beforeYearZero1() throws Exception {
+    public void testFactory_fromCalendarFields_beforeYearZero1() {
         GregorianCalendar cal = new GregorianCalendar(1, 1, 3, 4, 5, 6);
         cal.set(Calendar.ERA, GregorianCalendar.BC);
         cal.set(Calendar.MILLISECOND, 7);
@@ -111,7 +111,7 @@ public class TestLocalDate_Constructors extends TestCase {
         assertEquals(expected, LocalDate.fromCalendarFields(cal));
     }
 
-    public void testFactory_fromCalendarFields_beforeYearZero3() throws Exception {
+    public void testFactory_fromCalendarFields_beforeYearZero3() {
         GregorianCalendar cal = new GregorianCalendar(3, 1, 3, 4, 5, 6);
         cal.set(Calendar.ERA, GregorianCalendar.BC);
         cal.set(Calendar.MILLISECOND, 7);
@@ -119,7 +119,7 @@ public class TestLocalDate_Constructors extends TestCase {
         assertEquals(expected, LocalDate.fromCalendarFields(cal));
     }
 
-    public void testFactory_fromCalendarFields_null() throws Exception {
+    public void testFactory_fromCalendarFields_null() {
         try {
             LocalDate.fromCalendarFields((Calendar) null);
             fail();
@@ -127,21 +127,21 @@ public class TestLocalDate_Constructors extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testFactory_fromDateFields_after1970() throws Exception {
+    public void testFactory_fromDateFields_after1970() {
         GregorianCalendar cal = new GregorianCalendar(1970, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         LocalDate expected = new LocalDate(1970, 2, 3);
         assertEquals(expected, LocalDate.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_fromDateFields_before1970() throws Exception {
+    public void testFactory_fromDateFields_before1970() {
         GregorianCalendar cal = new GregorianCalendar(1969, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         LocalDate expected = new LocalDate(1969, 2, 3);
         assertEquals(expected, LocalDate.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_fromDateFields_beforeYearZero1() throws Exception {
+    public void testFactory_fromDateFields_beforeYearZero1() {
         GregorianCalendar cal = new GregorianCalendar(1, 1, 3, 4, 5, 6);
         cal.set(Calendar.ERA, GregorianCalendar.BC);
         cal.set(Calendar.MILLISECOND, 7);
@@ -149,7 +149,7 @@ public class TestLocalDate_Constructors extends TestCase {
         assertEquals(expected, LocalDate.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_fromDateFields_beforeYearZero3() throws Exception {
+    public void testFactory_fromDateFields_beforeYearZero3() {
         GregorianCalendar cal = new GregorianCalendar(3, 1, 3, 4, 5, 6);
         cal.set(Calendar.ERA, GregorianCalendar.BC);
         cal.set(Calendar.MILLISECOND, 7);
@@ -157,7 +157,7 @@ public class TestLocalDate_Constructors extends TestCase {
         assertEquals(expected, LocalDate.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_fromDateFields_null() throws Exception {
+    public void testFactory_fromDateFields_null() {
         try {
             LocalDate.fromDateFields((Date) null);
             fail();
