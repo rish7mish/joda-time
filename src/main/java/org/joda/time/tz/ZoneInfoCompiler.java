@@ -595,7 +595,6 @@ public class ZoneInfoCompiler {
             if (index >= 0) {
                 line = line.substring(0, index);
             }
-            //System.out.println(line);
 
             // SPEC: Fields are separated from one
             // another by one or more white space characters.  The white space
