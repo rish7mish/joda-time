@@ -447,7 +447,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForFields1() throws Exception {
+    public void testForFields1() {
         PeriodType type = PeriodType.forFields(new DurationFieldType[] {
             DurationFieldType.years(),
         });
@@ -483,7 +483,7 @@ public class TestPeriodType extends TestCase {
     }
 
     public void testForFields2() throws Exception {
-        DurationFieldType[] types = new DurationFieldType[] {
+        DurationFieldType[] types = {
             DurationFieldType.years(),
             DurationFieldType.hours(),
         };
@@ -503,7 +503,7 @@ public class TestPeriodType extends TestCase {
     }
 
     public void testForFields3() throws Exception {
-        DurationFieldType[] types = new DurationFieldType[] {
+        DurationFieldType[] types = {
             DurationFieldType.months(),
             DurationFieldType.weeks(),
         };
@@ -522,13 +522,13 @@ public class TestPeriodType extends TestCase {
         assertSameAfterSerialization(type);
     }
 
-    public void testForFields4() throws Exception {
-        DurationFieldType[] types = new DurationFieldType[] {
+    public void testForFields4() {
+        DurationFieldType[] types = {
             DurationFieldType.weeks(),
             DurationFieldType.days(),  // adding this makes this test unique, so cache is not pre-populated
             DurationFieldType.months(),
         };
-        DurationFieldType[] types2 = new DurationFieldType[] {
+        DurationFieldType[] types2 = {
             DurationFieldType.months(),
             DurationFieldType.days(),
             DurationFieldType.weeks(),
@@ -538,8 +538,8 @@ public class TestPeriodType extends TestCase {
         assertEquals(true, type == type2);
     }
 
-    public void testForFields5() throws Exception {
-        DurationFieldType[] types = new DurationFieldType[] {
+    public void testForFields5() {
+        DurationFieldType[] types = {
             DurationFieldType.centuries(),
             DurationFieldType.months(),
         };
@@ -557,7 +557,7 @@ public class TestPeriodType extends TestCase {
         }
     }
 
-    public void testForFields6() throws Exception {
+    public void testForFields6() {
         DurationFieldType[] types = null;
         try {
             PeriodType.forFields(types);
@@ -598,12 +598,12 @@ public class TestPeriodType extends TestCase {
     }
 
     // ensure hash key distribution
-    public void testForFields7() throws Exception {
-        DurationFieldType[] types = new DurationFieldType[] {
+    public void testForFields7() {
+        DurationFieldType[] types = {
             DurationFieldType.weeks(),
             DurationFieldType.months(),
         };
-        DurationFieldType[] types2 = new DurationFieldType[] {
+        DurationFieldType[] types2 = {
             DurationFieldType.seconds(),
         };
         PeriodType type = PeriodType.forFields(types);
@@ -810,7 +810,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testMaskTwice1() throws Exception {
+    public void testMaskTwice1() {
         PeriodType type = PeriodType.standard().withYearsRemoved();
         PeriodType type2 = type.withYearsRemoved();
         assertEquals(true, type == type2);
@@ -845,7 +845,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testMaskTwice2() throws Exception {
+    public void testMaskTwice2() {
         PeriodType type = PeriodType.dayTime();
         PeriodType type2 = type.withYearsRemoved();
         assertEquals(true, type == type2);
@@ -876,7 +876,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testEquals() throws Exception {
+    public void testEquals() {
         PeriodType type = PeriodType.dayTime().withMillisRemoved();
         assertEquals(true, type.equals(type));
         assertEquals(true, type.equals(PeriodType.dayTime().withMillisRemoved()));
@@ -884,13 +884,13 @@ public class TestPeriodType extends TestCase {
         assertEquals(false, type.equals(""));
     }
 
-    public void testHashCode() throws Exception {
+    public void testHashCode() {
         PeriodType type = PeriodType.dayTime().withMillisRemoved();
         assertEquals(type.hashCode(), type.hashCode());
     }
 
     //-----------------------------------------------------------------------
-    public void testIsSupported() throws Exception {
+    public void testIsSupported() {
         PeriodType type = PeriodType.dayTime().withMillisRemoved();
         assertEquals(false, type.isSupported(DurationFieldType.years()));
         assertEquals(false, type.isSupported(DurationFieldType.months()));
@@ -903,7 +903,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIndexOf() throws Exception {
+    public void testIndexOf() {
         PeriodType type = PeriodType.dayTime().withMillisRemoved();
         assertEquals(-1, type.indexOf(DurationFieldType.years()));
         assertEquals(-1, type.indexOf(DurationFieldType.months()));
