@@ -426,7 +426,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testForFields_weekBased_YW() {
-        DateTimeFieldType[] fields = new DateTimeFieldType[] {
+        DateTimeFieldType[] fields = {
                 DateTimeFieldType.weekyear(),
                 DateTimeFieldType.weekOfWeekyear(),
         };
