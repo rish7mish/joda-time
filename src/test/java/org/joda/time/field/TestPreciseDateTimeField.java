@@ -393,9 +393,6 @@ public class TestPreciseDateTimeField extends TestCase {
     }
 
     //------------------------------------------------------------------------
-//    public abstract DurationField getDurationField();
-//
-//    public abstract DurationField getRangeDurationField();
 
     public void test_isLeap_long() {
         BaseDateTimeField field = new MockPreciseDateTimeField();
