@@ -83,7 +83,7 @@ public class TestFixedDateTimeZone extends TestCase {
         assertEquals(false, zone1.hashCode() == zone4.hashCode());
     }
 
-    public void testToTimeZone1() throws Exception {
+    public void testToTimeZone1() {
         FixedDateTimeZone zone = new FixedDateTimeZone("+00:01", "+00:01", 60000, 60000);
         java.util.TimeZone tz = zone.toTimeZone();
         
