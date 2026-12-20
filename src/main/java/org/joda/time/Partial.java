@@ -218,7 +218,7 @@ public final class Partial
             DateTimeFieldType loopType = types[i];
             DurationField loopUnitField = loopType.getDurationType().getField(iChronology);
             if (i > 0) {
-                if (loopUnitField.isSupported() == false) {
+                if (!loopUnitField.isSupported()) {
                     if (lastUnitField.isSupported()) {
                         throw new IllegalArgumentException("Types array must be in order largest-smallest: " +
                                         types[i - 1].getName() + " < " + loopType.getName());
@@ -268,9 +268,9 @@ public final class Partial
             lastUnitField = loopUnitField;
         }
         
-        iTypes = (DateTimeFieldType[]) types.clone();
+        iTypes = types.clone();
         chronology.validate(this, values);
-        iValues = (int[]) values.clone();
+        iValues = values.clone();
     }
 
     /**
@@ -383,7 +383,7 @@ public final class Partial
      */
     @Override
     public DateTimeFieldType[] getFieldTypes() {
-        return (DateTimeFieldType[]) iTypes.clone();
+        return iTypes.clone();
     }
 
     //-----------------------------------------------------------------------
@@ -409,7 +409,7 @@ public final class Partial
      */
     @Override
     public int[] getValues() {
-        return (int[]) iValues.clone();
+        return iValues.clone();
     }
 
     //-----------------------------------------------------------------------
