@@ -174,7 +174,7 @@ public abstract class BasePeriod
                     throw new IllegalArgumentException("ReadablePartial objects must have the same set of fields");
                 }
             }
-            if (DateTimeUtils.isContiguous(start) == false) {
+            if (!DateTimeUtils.isContiguous(start)) {
                 throw new IllegalArgumentException("ReadablePartial objects must be contiguous");
             }
             iType = checkPeriodType(type);
