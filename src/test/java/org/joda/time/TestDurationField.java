@@ -48,7 +48,7 @@ public class TestDurationField extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void test_subtract() throws Exception {
+    public void test_subtract() {
         DurationField fld = ISOChronology.getInstanceUTC().millis();
         assertEquals(900, fld.subtract(1000L, 100));
         assertEquals(900L, fld.subtract(1000L, 100L));
