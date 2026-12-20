@@ -694,7 +694,7 @@ public abstract class DateTimeZone implements Serializable {
 
         int hours = offset / DateTimeConstants.MILLIS_PER_HOUR;
         FormatUtils.appendPaddedInteger(buf, hours, 2);
-        offset -= hours * (int) DateTimeConstants.MILLIS_PER_HOUR;
+        offset -= hours * DateTimeConstants.MILLIS_PER_HOUR;
 
         int minutes = offset / DateTimeConstants.MILLIS_PER_MINUTE;
         buf.append(':');
