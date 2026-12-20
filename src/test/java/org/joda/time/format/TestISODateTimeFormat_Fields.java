@@ -1006,7 +1006,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
                 DateTimeFieldType.minuteOfHour(),
                 DateTimeFieldType.millisOfSecond(),
         };
-        int[] values = new int[] {10, 20, 40};
+        int[] values = {10, 20, 40};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, false);
         assertEquals("10:20-.040", f.print(new Partial(fields, values)));
