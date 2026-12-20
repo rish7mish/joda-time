@@ -316,10 +316,6 @@ public class TestDateTimeZone extends TestCase {
             TimeZone juZone = TimeZone.getTimeZone(key);
             DateTimeZone zone = DateTimeZone.forTimeZone(juZone);
             assertEquals(DateTimeZone.forID(value), zone);
-//            System.out.println(juZone);
-//            System.out.println(juZone.getDisplayName());
-//            System.out.println(zone);
-//            System.out.println("------");
         }
         // gee thanks time-zone db maintainer for damaging the database
         // and breaking the long-standing  association with CAT/EAT
