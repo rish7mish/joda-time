@@ -383,7 +383,7 @@ public final class Partial
      */
     @Override
     public DateTimeFieldType[] getFieldTypes() {
-        return (DateTimeFieldType[]) iTypes.clone();
+        return iTypes.clone();
     }
 
     //-----------------------------------------------------------------------
