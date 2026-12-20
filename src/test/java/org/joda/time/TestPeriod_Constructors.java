@@ -1491,7 +1491,7 @@ public class TestPeriod_Constructors extends TestCase {
     @SuppressWarnings("deprecation")
     public void testFactoryFieldDifference1() throws Throwable {
         YearMonthDay start = new YearMonthDay(2005, 4, 9);
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.monthOfYear(),
             DateTimeFieldType.dayOfMonth(),
@@ -1534,7 +1534,7 @@ public class TestPeriod_Constructors extends TestCase {
 
     @SuppressWarnings("deprecation")
     public void testFactoryFieldDifference4() throws Throwable {
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.monthOfYear(),
             DateTimeFieldType.dayOfWeek(),
@@ -1548,7 +1548,7 @@ public class TestPeriod_Constructors extends TestCase {
     }
 
     public void testFactoryFieldDifference5() throws Throwable {
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.dayOfMonth(),
             DateTimeFieldType.dayOfWeek(),
