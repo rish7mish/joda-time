@@ -127,7 +127,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
                 DateTimeFieldType.monthOfYear(),
                 DateTimeFieldType.dayOfMonth(),
         };
-        DateTimeFieldType[] dupFields = new DateTimeFieldType[] {
+        DateTimeFieldType[] dupFields = {
                 DateTimeFieldType.year(),
                 DateTimeFieldType.monthOfYear(),
                 DateTimeFieldType.dayOfMonth(),
