@@ -473,7 +473,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(false, StringConverter.INSTANCE.isReadableInterval("", null));
     }
 
-    public void testSetIntoInterval_Object_Chronology1() throws Exception {
+    public void testSetIntoInterval_Object_Chronology1() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2004-06-09/P1Y2M", null);
         assertEquals(new DateTime(2004, 6, 9, 0, 0, 0, 0), m.getStart());
