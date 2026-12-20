@@ -810,7 +810,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testMaskTwice1() throws Exception {
+    public void testMaskTwice1() {
         PeriodType type = PeriodType.standard().withYearsRemoved();
         PeriodType type2 = type.withYearsRemoved();
         assertEquals(true, type == type2);
