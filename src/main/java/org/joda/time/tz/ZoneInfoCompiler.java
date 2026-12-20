@@ -219,7 +219,7 @@ public class ZoneInfoCompiler {
 
         short count = 0;
         for (Entry<String, DateTimeZone> entry : zimap.entrySet()) {
-            String id = (String)entry.getKey();
+            String id = entry.getKey();
             if (!idToIndex.containsKey(id)) {
                 Short index = Short.valueOf(count);
                 idToIndex.put(id, index);
@@ -228,7 +228,7 @@ public class ZoneInfoCompiler {
                     throw new InternalError("Too many time zone ids");
                 }
             }
-            id = ((DateTimeZone)entry.getValue()).getID();
+            id = entry.getValue().getID();
             if (!idToIndex.containsKey(id)) {
                 Short index = Short.valueOf(count);
                 idToIndex.put(id, index);
@@ -595,7 +595,6 @@ public class ZoneInfoCompiler {
             if (index >= 0) {
                 line = line.substring(0, index);
             }
-            //System.out.println(line);
 
             // SPEC: Fields are separated from one
             // another by one or more white space characters.  The white space
@@ -1041,14 +1040,6 @@ public class ZoneInfoCompiler {
                 iNext = new Zone(iName, st);
             }
         }
-
-        /*
-        public DateTimeZone buildDateTimeZone(Map ruleSets) {
-            DateTimeZoneBuilder builder = new DateTimeZoneBuilder();
-            addToBuilder(builder, ruleSets);
-            return builder.toDateTimeZone(iName);
-        }
-        */
 
         /**
          * Adds zone info to the builder.
