@@ -539,7 +539,7 @@ public class TestPeriodType extends TestCase {
     }
 
     public void testForFields5() throws Exception {
-        DurationFieldType[] types = new DurationFieldType[] {
+        DurationFieldType[] types = {
             DurationFieldType.centuries(),
             DurationFieldType.months(),
         };
