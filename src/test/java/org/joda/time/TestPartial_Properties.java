@@ -31,15 +31,15 @@ public class TestPartial_Properties extends TestCase {
     private static final DateTimeZone PARIS = DateTimeZone.forID("Europe/Paris");
     
     private DateTimeZone zone = null;
-    private static final DateTimeFieldType[] TYPES = new DateTimeFieldType[] {
+    private static final DateTimeFieldType[] TYPES = {
         DateTimeFieldType.hourOfDay(),
         DateTimeFieldType.minuteOfHour(),
         DateTimeFieldType.secondOfMinute(),
         DateTimeFieldType.millisOfSecond()
     };
-    private static final int[] VALUES = new int[] {10, 20, 30, 40};
-    private static final int[] VALUES1 = new int[] {1, 2, 3, 4};
-    private static final int[] VALUES2 = new int[] {5, 6, 7, 8};
+    private static final int[] VALUES = {10, 20, 30, 40};
+    private static final int[] VALUES1 = {1, 2, 3, 4};
+    private static final int[] VALUES2 = {5, 6, 7, 8};
 
 //    private long TEST_TIME_NOW =
 //        10L * DateTimeConstants.MILLIS_PER_HOUR
@@ -111,28 +111,6 @@ public class TestPartial_Properties extends TestCase {
         assertEquals(23, test.property(DateTimeFieldType.hourOfDay()).getMaximumValueOverall());
     }
 
-//    public void testPropertyAddHour() {
-//        Partial test = new Partial(TYPES, VALUES);
-//        Partial copy = test.property(DateTimeFieldType.hourOfDay()).addToCopy(9);
-//        check(test, 10, 20, 30, 40);
-//        check(copy, 19, 20, 30, 40);
-//        
-//        copy = test.property(DateTimeFieldType.hourOfDay()).addToCopy(0);
-//        check(copy, 10, 20, 30, 40);
-//        
-//        copy = test.property(DateTimeFieldType.hourOfDay()).addToCopy(13);
-//        check(copy, 23, 20, 30, 40);
-//        
-//        copy = test.property(DateTimeFieldType.hourOfDay()).addToCopy(14);
-//        check(copy, 0, 20, 30, 40);
-//        
-//        copy = test.property(DateTimeFieldType.hourOfDay()).addToCopy(-10);
-//        check(copy, 0, 20, 30, 40);
-//        
-//        copy = test.property(DateTimeFieldType.hourOfDay()).addToCopy(-11);
-//        check(copy, 23, 20, 30, 40);
-//    }
-//
     public void testPropertyAddHour() {
         Partial test = new Partial(TYPES, VALUES);
         Partial copy = test.property(DateTimeFieldType.hourOfDay()).addToCopy(9);
