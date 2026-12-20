@@ -800,7 +800,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
                 DateTimeFieldType.secondOfMinute(),
                 DateTimeFieldType.millisOfSecond(),
         };
-        int[] values = new int[] {30, 40};
+        int[] values = {30, 40};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, true);
         assertEquals("--30.040", f.print(new Partial(fields, values)));
