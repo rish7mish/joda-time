@@ -295,7 +295,6 @@ class ConverterSet {
             return converters[0];
         }
 
-        // Class c implements a, b {}
         // Converters exist only for a and b. Which is better? Neither.
 
         StringBuilder msg = new StringBuilder();
