@@ -141,7 +141,7 @@ public class TestLocalTime_Constructors extends TestCase {
         assertEquals(expected, LocalTime.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_FromDateFields_before1970() throws Exception {
+    public void testFactory_FromDateFields_before1970() {
         GregorianCalendar cal = new GregorianCalendar(1969, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         LocalTime expected = new LocalTime(4, 5, 6, 7);
