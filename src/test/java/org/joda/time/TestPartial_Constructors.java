@@ -402,7 +402,7 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructorEx9_TypeArray_intArray() throws Throwable {
-        int[] values = new int[] {3, 0};
+        int[] values = {3, 0};
         DateTimeFieldType[] types = {
             DateTimeFieldType.dayOfMonth(), DateTimeFieldType.dayOfWeek()};
         try {
