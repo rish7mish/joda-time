@@ -923,11 +923,9 @@ public final class GJChronology extends AssembledChronology {
         public long roundFloor(long instant) {
             if (instant >= iCutover) {
                 instant = iGregorianField.roundFloor(instant);
-                if (instant < iCutover) {
+                if (instant < iCutover && instant + iGapDuration < iCutover) {
                     // Only adjust if gap fully crossed.
-                    if (instant + iGapDuration < iCutover) {
-                        instant = gregorianToJulian(instant);
-                    }
+                    instant = gregorianToJulian(instant);
                 }
             } else {
                 instant = iJulianField.roundFloor(instant);
