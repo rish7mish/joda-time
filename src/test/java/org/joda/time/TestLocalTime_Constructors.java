@@ -122,7 +122,7 @@ public class TestLocalTime_Constructors extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testFactory_FromCalendarFields_Calendar() throws Exception {
+    public void testFactory_FromCalendarFields_Calendar() {
         GregorianCalendar cal = new GregorianCalendar(1970, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         LocalTime expected = new LocalTime(4, 5, 6, 7);
