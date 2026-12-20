@@ -356,7 +356,7 @@ public class TestLocalDateTime_Basics extends TestCase {
             DateTimeFieldType.dayOfMonth(),
             DateTimeFieldType.millisOfDay(),
         };
-        int[] values = new int[] {2005, 6, 2, MILLIS_OF_DAY_UTC};
+        int[] values = {2005, 6, 2, MILLIS_OF_DAY_UTC};
         Partial p = new Partial(types, values);
         assertEquals(0, test1.compareTo(p));
         try {
