@@ -412,7 +412,6 @@ public class TestGJChronology extends TestCase {
         // numbers than the full julian year of 1582, the week number is off by
         // one after the addition.
         //
-        //testAdd("1582-W42-1", DurationFieldType.weekyears(), 1, "1583-W42-1");
 
         // Leap years...
         testAdd("1580-W01-1", DurationFieldType.weekyears(), 4, "1584-W01-1");
