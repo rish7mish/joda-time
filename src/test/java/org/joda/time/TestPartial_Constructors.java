@@ -195,7 +195,7 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructor_TypeArray_intArray_year_weekyear() throws Throwable {
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.weekyear()
         };
