@@ -135,7 +135,6 @@ public class TestDateTimeComparator extends TestCase {
     public void setUp() /* throws Exception */ {
         Chronology chrono = ISOChronology.getInstanceUTC();
 
-        // super.setUp();
         // Obtain comparator's
         cMillis = DateTimeComparator.getInstance(null, DateTimeFieldType.secondOfMinute());
         cSecond = DateTimeComparator.getInstance(DateTimeFieldType.secondOfMinute(), DateTimeFieldType.minuteOfHour());
