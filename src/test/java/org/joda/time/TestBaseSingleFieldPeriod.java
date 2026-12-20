@@ -44,6 +44,7 @@ public class TestBaseSingleFieldPeriod extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // nothing to set up: each test creates its own fixtures
     }
 
     @Override
