@@ -87,7 +87,7 @@ public class TestReadablePeriodConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         assertEquals(PeriodType.standard(),
             ReadablePeriodConverter.INSTANCE.getPeriodType(new Period(123L, PeriodType.standard())));
         assertEquals(PeriodType.yearMonthDayTime(),
