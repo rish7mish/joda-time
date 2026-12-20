@@ -38,6 +38,7 @@ public class DefaultNameProvider implements NameProvider {
     private HashMap<Locale, Map<String, Map<Boolean, Object>>> iByLocaleCache2 = createCache();
 
     public DefaultNameProvider() {
+        // intentionally empty: the instance caches are initialized by their field initializers
     }
 
     //-----------------------------------------------------------------------
