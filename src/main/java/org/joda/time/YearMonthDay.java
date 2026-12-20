@@ -69,7 +69,7 @@ public final class YearMonthDay
     /** Serialization version */
     private static final long serialVersionUID = 797544782896179L;
     /** The singleton set of field types */
-    private static final DateTimeFieldType[] FIELD_TYPES = new DateTimeFieldType[] {
+    private static final DateTimeFieldType[] FIELD_TYPES = {
         DateTimeFieldType.year(),
         DateTimeFieldType.monthOfYear(),
         DateTimeFieldType.dayOfMonth(),
