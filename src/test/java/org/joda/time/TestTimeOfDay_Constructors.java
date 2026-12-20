@@ -129,7 +129,7 @@ public class TestTimeOfDay_Constructors extends TestCase {
         assertEquals(expected, TimeOfDay.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_FromDateFields_null() throws Exception {
+    public void testFactory_FromDateFields_null() {
         try {
             TimeOfDay.fromDateFields(null);
             fail();
