@@ -603,7 +603,7 @@ public class TestPeriodType extends TestCase {
             DurationFieldType.weeks(),
             DurationFieldType.months(),
         };
-        DurationFieldType[] types2 = new DurationFieldType[] {
+        DurationFieldType[] types2 = {
             DurationFieldType.seconds(),
         };
         PeriodType type = PeriodType.forFields(types);
