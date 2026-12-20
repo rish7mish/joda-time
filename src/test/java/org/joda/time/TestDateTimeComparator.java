@@ -135,7 +135,6 @@ public class TestDateTimeComparator extends TestCase {
     public void setUp() /* throws Exception */ {
         Chronology chrono = ISOChronology.getInstanceUTC();
 
-        // super.setUp();
         // Obtain comparator's
         cMillis = DateTimeComparator.getInstance(null, DateTimeFieldType.secondOfMinute());
         cSecond = DateTimeComparator.getInstance(DateTimeFieldType.secondOfMinute(), DateTimeFieldType.minuteOfHour());
@@ -157,7 +156,6 @@ public class TestDateTimeComparator extends TestCase {
      */
     @Override
     protected void tearDown() /* throws Exception */ {
-        // super.tearDown();
         aDateTime = null;
         bDateTime = null;
         //
