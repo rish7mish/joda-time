@@ -127,7 +127,7 @@ public class TestLocalDateTime_Constructors extends TestCase {
         assertEquals(expected, LocalDateTime.fromCalendarFields(cal));
     }
 
-    public void testFactory_fromCalendarFields_null() throws Exception {
+    public void testFactory_fromCalendarFields_null() {
         try {
             LocalDateTime.fromCalendarFields((Calendar) null);
             fail();
