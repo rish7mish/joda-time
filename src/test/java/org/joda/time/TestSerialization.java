@@ -74,12 +74,6 @@ public class TestSerialization extends TestCase {
             + 14L * DateTimeConstants.MILLIS_PER_HOUR
             + 28L * DateTimeConstants.MILLIS_PER_MINUTE;
 
-//    private static class MockDelegatedDurationField extends DelegatedDurationField implements Serializable {
-//        private static final long serialVersionUID = 1878496002811998493L;        
-//        public MockDelegatedDurationField() {
-//            super(MillisDurationField.INSTANCE);
-//        }
-//    }
 
     private DateTimeZone originalDateTimeZone = null;
     private TimeZone originalTimeZone = null;
