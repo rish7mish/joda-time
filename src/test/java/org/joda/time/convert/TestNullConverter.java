@@ -118,7 +118,7 @@ public class TestNullConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(null, NullConverter.INSTANCE.getSupportedType());
     }
 
