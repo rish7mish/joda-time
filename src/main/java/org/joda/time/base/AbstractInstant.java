@@ -260,7 +260,7 @@ public abstract class AbstractInstant implements ReadableInstant {
         if (this == readableInstant) {
             return true;
         }
-        if (readableInstant instanceof ReadableInstant == false) {
+        if (!(readableInstant instanceof ReadableInstant)) {
             return false;
         }
         ReadableInstant otherInstant = (ReadableInstant) readableInstant;
