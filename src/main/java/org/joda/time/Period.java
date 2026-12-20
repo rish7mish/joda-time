@@ -1403,7 +1403,7 @@ public final class Period
         millis += ((long) getMinutes()) * DateTimeConstants.MILLIS_PER_MINUTE;
         millis += ((long) getHours()) * DateTimeConstants.MILLIS_PER_HOUR;
         millis += ((long) getDays()) * DateTimeConstants.MILLIS_PER_DAY;
-        long weeks = ((long) getWeeks()) + millis / DateTimeConstants.MILLIS_PER_WEEK;
+        long weeks = getWeeks() + millis / DateTimeConstants.MILLIS_PER_WEEK;
         return Weeks.weeks(FieldUtils.safeToInt(weeks));
     }
 
