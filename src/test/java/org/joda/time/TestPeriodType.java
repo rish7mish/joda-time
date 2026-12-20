@@ -557,7 +557,7 @@ public class TestPeriodType extends TestCase {
         }
     }
 
-    public void testForFields6() throws Exception {
+    public void testForFields6() {
         DurationFieldType[] types = null;
         try {
             PeriodType.forFields(types);
