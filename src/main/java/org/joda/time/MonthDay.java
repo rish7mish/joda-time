@@ -76,7 +76,7 @@ public final class MonthDay
     private static final long serialVersionUID = 2954560699050434609L;
 
     /** The singleton set of field types */
-    private static final DateTimeFieldType[] FIELD_TYPES = new DateTimeFieldType[] {
+    private static final DateTimeFieldType[] FIELD_TYPES = {
         DateTimeFieldType.monthOfYear(),
         DateTimeFieldType.dayOfMonth(), };
 
@@ -379,7 +379,7 @@ public final class MonthDay
      * @return the resolved object, not null
      */
     private Object readResolve() {
-        if (DateTimeZone.UTC.equals(getChronology().getZone()) == false) {
+        if (!DateTimeZone.UTC.equals(getChronology().getZone())) {
             return new MonthDay(this, getChronology().withUTC());
         }
         return this;
@@ -439,7 +439,7 @@ public final class MonthDay
      */
     @Override
     public DateTimeFieldType[] getFieldTypes() {
-        return (DateTimeFieldType[]) FIELD_TYPES.clone();
+        return FIELD_TYPES.clone();
     }
 
     //-----------------------------------------------------------------------
