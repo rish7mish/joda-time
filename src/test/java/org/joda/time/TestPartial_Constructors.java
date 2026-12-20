@@ -422,7 +422,7 @@ public class TestPartial_Constructors extends TestCase {
             DateTimeFieldType.year(),
             DateTimeFieldType.dayOfYear()
         };
-        int[] values = new int[] {2005, 33};
+        int[] values = {2005, 33};
         Partial test = new Partial(types, values, GREGORIAN_PARIS);
         assertEquals(GREGORIAN_UTC, test.getChronology());
         assertEquals(2, test.size());
