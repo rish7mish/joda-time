@@ -89,17 +89,6 @@ public class TestDateTimeZone extends TestCase {
     private long TEST_TIME_WINTER =
             (y2002days + 9L -1L) * DateTimeConstants.MILLIS_PER_DAY;
             
-//    // 2002-04-05 Fri
-//    private long TEST_TIME1 =
-//            (y2002days + 31L + 28L + 31L + 5L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//            + 12L * DateTimeConstants.MILLIS_PER_HOUR
-//            + 24L * DateTimeConstants.MILLIS_PER_MINUTE;
-//        
-//    // 2003-05-06 Tue
-//    private long TEST_TIME2 =
-//            (y2003days + 31L + 28L + 31L + 30L + 6L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//            + 14L * DateTimeConstants.MILLIS_PER_HOUR
-//            + 28L * DateTimeConstants.MILLIS_PER_MINUTE;
     
     private static final Policy RESTRICT;
     private static final Policy ALLOW;
@@ -121,7 +110,6 @@ public class TestDateTimeZone extends TestCase {
                     return false;
                 }
                 return true;
-//                return super.implies(domain, permission);
             }
         };
         ALLOW = new Policy() {
@@ -316,10 +304,6 @@ public class TestDateTimeZone extends TestCase {
             TimeZone juZone = TimeZone.getTimeZone(key);
             DateTimeZone zone = DateTimeZone.forTimeZone(juZone);
             assertEquals(DateTimeZone.forID(value), zone);
-//            System.out.println(juZone);
-//            System.out.println(juZone.getDisplayName());
-//            System.out.println(zone);
-//            System.out.println("------");
         }
         // gee thanks time-zone db maintainer for damaging the database
         // and breaking the long-standing  association with CAT/EAT
@@ -434,7 +418,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals("-08:00", zone.getID());
     }
 
-    public void testFromTimeZoneInvalid() throws Exception {
+    public void testFromTimeZoneInvalid() {
         TimeZone jdkZone = new TimeZone() {
             private static final long serialVersionUID = 1L;
             @Override
@@ -1262,7 +1246,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals(zone, result);
     }
 
-    public void testCommentParse() throws Exception {
+    public void testCommentParse() {
         // A bug in ZoneInfoCompiler's handling of comments broke Europe/Athens
         // after 1980. This test is included to make sure it doesn't break again.
 
@@ -1271,7 +1255,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals(1115313015000L, dt.getMillis());
     }
 
-    public void testPatchedNameKeysLondon() throws Exception {
+    public void testPatchedNameKeysLondon() {
         // the tz database does not have unique name keys [1716305]
         DateTimeZone zone = DateTimeZone.forID("Europe/London");
         
@@ -1281,7 +1265,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals(false, str1.equals(str2));
     }
 
-    public void testPatchedNameKeysSydney() throws Exception {
+    public void testPatchedNameKeysSydney() {
         // the tz database does not have unique name keys [1716305]
         DateTimeZone zone = DateTimeZone.forID("Australia/Sydney");
         
@@ -1291,7 +1275,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals(false, str1.equals(str2));
     }
 
-    public void testPatchedNameKeysSydneyHistoric() throws Exception {
+    public void testPatchedNameKeysSydneyHistoric() {
         // the tz database does not have unique name keys [1716305]
         DateTimeZone zone = DateTimeZone.forID("Australia/Sydney");
         
@@ -1301,7 +1285,7 @@ public class TestDateTimeZone extends TestCase {
         assertEquals(false, str1.equals(str2));
     }
 
-    public void testPatchedNameKeysGazaHistoric() throws Exception {
+    public void testPatchedNameKeysGazaHistoric() {
         // the tz database does not have unique name keys [1716305]
         DateTimeZone zone = DateTimeZone.forID("Africa/Johannesburg");
         
@@ -1312,7 +1296,7 @@ public class TestDateTimeZone extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIdNotAutoMapped_Asia_Yangon() throws Exception {
+    public void testIdNotAutoMapped_Asia_Yangon() {
         DateTimeZone zoneOld = DateTimeZone.forID("Asia/Rangoon");
         assertEquals(zoneOld.getID(), "Asia/Yangon");
 
