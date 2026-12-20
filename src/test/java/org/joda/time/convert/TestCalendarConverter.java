@@ -84,7 +84,7 @@ public class TestCalendarConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(Calendar.class, CalendarConverter.INSTANCE.getSupportedType());
     }
 
