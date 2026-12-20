@@ -56,7 +56,7 @@ public class TestUTCProvider extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetAvailableIDs() throws Exception {
+    public void testGetAvailableIDs() {
         Provider p = new UTCProvider();
         Set set = p.getAvailableIDs();
         assertEquals(1, set.size());
@@ -64,7 +64,7 @@ public class TestUTCProvider extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetZone_String() throws Exception {
+    public void testGetZone_String() {
         Provider p = new UTCProvider();
         assertSame(DateTimeZone.UTC, p.getZone("UTC"));
         assertEquals(null, p.getZone(null));
