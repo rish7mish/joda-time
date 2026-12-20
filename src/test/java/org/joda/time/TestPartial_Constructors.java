@@ -173,11 +173,11 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructor_TypeArray_intArray() throws Throwable {
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.dayOfYear()
         };
-        int[] values = new int[] {2005, 33};
+        int[] values = {2005, 33};
         Partial test = new Partial(types, values);
         assertEquals(ISO_UTC, test.getChronology());
         assertEquals(2, test.size());
@@ -195,11 +195,11 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructor_TypeArray_intArray_year_weekyear() throws Throwable {
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.weekyear()
         };
-        int[] values = new int[] {2005, 2006};
+        int[] values = {2005, 2006};
         Partial test = new Partial(types, values);
         assertEquals(ISO_UTC, test.getChronology());
         assertEquals(2, test.size());
@@ -282,8 +282,8 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructorEx7_TypeArray_intArray_inOrder() throws Throwable {
-        int[] values = new int[] {1, 1, 1};
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        int[] values = {1, 1, 1};
+        DateTimeFieldType[] types = {
             DateTimeFieldType.dayOfMonth(), DateTimeFieldType.year(), DateTimeFieldType.monthOfYear() };
         try {
             new Partial(types, values);
@@ -360,8 +360,8 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructorEx8_TypeArray_intArray_duplicate() throws Throwable {
-        int[] values = new int[] {1, 1, 1};
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        int[] values = {1, 1, 1};
+        DateTimeFieldType[] types = {
             DateTimeFieldType.era(), DateTimeFieldType.year(), DateTimeFieldType.year() };
         try {
             new Partial(types, values);
@@ -402,8 +402,8 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructorEx9_TypeArray_intArray() throws Throwable {
-        int[] values = new int[] {3, 0};
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        int[] values = {3, 0};
+        DateTimeFieldType[] types = {
             DateTimeFieldType.dayOfMonth(), DateTimeFieldType.dayOfWeek()};
         try {
             new Partial(types, values);
@@ -418,11 +418,11 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructor_TypeArray_intArray_Chrono() throws Throwable {
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.dayOfYear()
         };
-        int[] values = new int[] {2005, 33};
+        int[] values = {2005, 33};
         Partial test = new Partial(types, values, GREGORIAN_PARIS);
         assertEquals(GREGORIAN_UTC, test.getChronology());
         assertEquals(2, test.size());
