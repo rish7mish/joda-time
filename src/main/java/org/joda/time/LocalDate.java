@@ -556,7 +556,7 @@ public final class LocalDate
         if (fieldType == null) {
             throw new IllegalArgumentException("The DateTimeFieldType must not be null");
         }
-        if (isSupported(fieldType) == false) {
+        if (!isSupported(fieldType)) {
             throw new IllegalArgumentException("Field '" + fieldType + "' is not supported");
         }
         return fieldType.getField(getChronology()).get(getLocalMillis());
