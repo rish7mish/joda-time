@@ -427,7 +427,6 @@ public class DateTimeZoneBuilder {
 
         if (newLocal != lastLocal) {
             transitions.add(tr);
-//            System.out.println("Adding   " + tr);
             return true;
         }
         Transition previous = transitions.remove(size - 1);
