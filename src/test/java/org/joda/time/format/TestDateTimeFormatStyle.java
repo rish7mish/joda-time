@@ -182,7 +182,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_mediumDate() throws Exception {
+    public void testForStyle_mediumDate() {
         DateTimeFormatter f = DateTimeFormat.mediumDate();
         DateTimeFormatter g = DateTimeFormat.forStyle("M-");
         assertSame(g, f);
@@ -195,7 +195,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_mediumTime() throws Exception {
+    public void testForStyle_mediumTime() {
         DateTimeFormatter f = DateTimeFormat.mediumTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("-M");
         assertSame(g, f);
@@ -208,7 +208,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_mediumDateTime() throws Exception {
+    public void testForStyle_mediumDateTime() {
         DateTimeFormatter f = DateTimeFormat.mediumDateTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("MM");
         assertSame(g, f);
@@ -222,7 +222,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_longDate() throws Exception {
+    public void testForStyle_longDate() {
         DateTimeFormatter f = DateTimeFormat.longDate();
         DateTimeFormatter g = DateTimeFormat.forStyle("L-");
         assertSame(g, f);
@@ -235,7 +235,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_longTime() throws Exception {
+    public void testForStyle_longTime() {
         DateTimeFormatter f = DateTimeFormat.longTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("-L");
         assertSame(g, f);
@@ -248,7 +248,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_longDateTime() throws Exception {
+    public void testForStyle_longDateTime() {
         DateTimeFormatter f = DateTimeFormat.longDateTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("LL");
         assertSame(g, f);
@@ -262,7 +262,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_fullDate() throws Exception {
+    public void testForStyle_fullDate() {
         DateTimeFormatter f = DateTimeFormat.fullDate();
         DateTimeFormatter g = DateTimeFormat.forStyle("F-");
         assertSame(g, f);
@@ -275,7 +275,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_fullTime() throws Exception {
+    public void testForStyle_fullTime() {
         DateTimeFormatter f = DateTimeFormat.fullTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("-F");
         assertSame(g, f);
@@ -288,7 +288,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_fullDateTime() throws Exception {
+    public void testForStyle_fullDateTime() {
         DateTimeFormatter f = DateTimeFormat.fullDateTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("FF");
         assertSame(g, f);
@@ -302,7 +302,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_shortMediumDateTime() throws Exception {
+    public void testForStyle_shortMediumDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("SM");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.MEDIUM, UK).format(dt.toDate());
@@ -313,7 +313,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_shortLongDateTime() throws Exception {
+    public void testForStyle_shortLongDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("SL");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.LONG, UK).format(dt.toDate());
@@ -324,7 +324,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_shortFullDateTime() throws Exception {
+    public void testForStyle_shortFullDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("SF");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.FULL, UK).format(dt.toDate());
@@ -336,7 +336,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_mediumShortDateTime() throws Exception {
+    public void testForStyle_mediumShortDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("MS");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT, UK).format(dt.toDate());
@@ -347,7 +347,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_mediumLongDateTime() throws Exception {
+    public void testForStyle_mediumLongDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("ML");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.LONG, UK).format(dt.toDate());
@@ -358,7 +358,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_mediumFullDateTime() throws Exception {
+    public void testForStyle_mediumFullDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("MF");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.FULL, UK).format(dt.toDate());
@@ -369,7 +369,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void test_patternForStyle() throws Exception {
+    public void test_patternForStyle() {
         String format = DateTimeFormat.patternForStyle("MF", UK);
         assertNotNull(format);
     }
