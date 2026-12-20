@@ -410,7 +410,6 @@ public class DateTimeZoneBuilder {
 
         Transition last = transitions.get(size - 1);
         if (!tr.isTransitionFrom(last)) {
-//            System.out.println("Rejected " + tr);
             return false;
         }
 
