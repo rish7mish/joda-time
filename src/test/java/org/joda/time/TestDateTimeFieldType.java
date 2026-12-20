@@ -289,7 +289,7 @@ public class TestDateTimeFieldType extends TestCase {
         Class cls = DateTimeFieldType.class.getDeclaredClasses()[0];
         assertEquals(1, cls.getDeclaredConstructors().length);
         Constructor con = cls.getDeclaredConstructors()[0];
-        Object[] params = new Object[] {
+        Object[] params = {
             "other", new Byte((byte) 128), DurationFieldType.hours(), DurationFieldType.months()};
         con.setAccessible(true);  // for Apache Harmony JVM
         DateTimeFieldType type = (DateTimeFieldType) con.newInstance(params);
