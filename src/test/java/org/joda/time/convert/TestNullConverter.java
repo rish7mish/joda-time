@@ -169,7 +169,7 @@ public class TestNullConverter extends TestCase {
         assertEquals(false, NullConverter.INSTANCE.isReadableInterval(null, null));
     }
 
-    public void testSetInto_Object_Chronology1() throws Exception {
+    public void testSetInto_Object_Chronology1() {
         MutableInterval m = new MutableInterval(1000L, 2000L, GJChronology.getInstance());
         NullConverter.INSTANCE.setInto(m, null, null);
         assertEquals(TEST_TIME_NOW, m.getStartMillis());
