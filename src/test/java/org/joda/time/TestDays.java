@@ -47,10 +47,12 @@ public class TestDays extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // Intentionally empty: each test needs no shared fixture set up beforehand.
     }
 
     @Override
     protected void tearDown() throws Exception {
+        // Intentionally empty: TestDays allocates no resources needing teardown.
     }
 
     //-----------------------------------------------------------------------
