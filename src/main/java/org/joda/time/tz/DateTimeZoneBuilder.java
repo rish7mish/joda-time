@@ -1520,8 +1520,7 @@ public class DateTimeZoneBuilder {
                 }
             }
 
-            if (tailZone != null) {
-                if (tailZone.iStartRecurrence.getNameKey()
+            if (tailZone != null && tailZone.iStartRecurrence.getNameKey()
                     .equals(tailZone.iEndRecurrence.getNameKey())) {
                     if (ZoneInfoLogger.verbose()) {
                         System.out.println("Fixing duplicate recurrent name key - " +
@@ -1540,7 +1539,6 @@ public class DateTimeZoneBuilder {
                             tailZone.iStartRecurrence,
                             tailZone.iEndRecurrence.renameAppend("-Summer"));
                     }
-                }
             }
             
             return new PrecalculatedZone
