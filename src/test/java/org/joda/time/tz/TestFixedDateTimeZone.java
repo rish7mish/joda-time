@@ -92,7 +92,7 @@ public class TestFixedDateTimeZone extends TestCase {
         assertEquals(60000, getOffset(tz, 1185951600000L));
     }
 
-    public void testToTimeZone2() throws Exception {
+    public void testToTimeZone2() {
         FixedDateTimeZone zone = new FixedDateTimeZone("A", "B", 1, 5);
         java.util.TimeZone tz = zone.toTimeZone();
         
