@@ -469,7 +469,7 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIsReadableInterval_Object_Chronology() throws Exception {
+    public void testIsReadableInterval_Object_Chronology() {
         assertEquals(false, StringConverter.INSTANCE.isReadableInterval("", null));
     }
 
