@@ -786,11 +786,9 @@ public final class GJChronology extends AssembledChronology {
         public long set(long instant, String text, Locale locale) {
             if (instant >= iCutover) {
                 instant = iGregorianField.set(instant, text, locale);
-                if (instant < iCutover) {
+                if (instant < iCutover && instant + iGapDuration < iCutover) {
                     // Only adjust if gap fully crossed.
-                    if (instant + iGapDuration < iCutover) {
-                        instant = gregorianToJulian(instant);
-                    }
+                    instant = gregorianToJulian(instant);
                     // Cannot verify that new value stuck because set may be lenient.
                 }
             } else {
