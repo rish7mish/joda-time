@@ -57,7 +57,7 @@ public class TestCachedDateTimeZone extends TestCase {
         DateTimeZone.setDefault(originalDateTimeZone);
     }
 
-    public void test_caching() throws Exception {
+    public void test_caching() {
         CachedDateTimeZone zone1 = CachedDateTimeZone.forZone(DateTimeZone.forID("Europe/Paris"));
         CachedDateTimeZone zone2 = CachedDateTimeZone.forZone(DateTimeZone.forID("Europe/Paris"));
         assertSame(zone1, zone2);
