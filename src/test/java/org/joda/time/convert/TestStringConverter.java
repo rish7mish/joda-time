@@ -446,7 +446,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(0, m.getMillis());
     }        
 
-    public void testSetIntoPeriod_Object8() throws Exception {
+    public void testSetIntoPeriod_Object8() {
         MutablePeriod m = new MutablePeriod();
         try {
             StringConverter.INSTANCE.setInto(m, "", null);
