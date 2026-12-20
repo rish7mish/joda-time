@@ -903,7 +903,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIndexOf() throws Exception {
+    public void testIndexOf() {
         PeriodType type = PeriodType.dayTime().withMillisRemoved();
         assertEquals(-1, type.indexOf(DurationFieldType.years()));
         assertEquals(-1, type.indexOf(DurationFieldType.months()));
