@@ -55,7 +55,7 @@ public class TestFixedDateTimeZone extends TestCase {
         DateTimeZone.setDefault(originalDateTimeZone);
     }
 
-    public void testEquals() throws Exception {
+    public void testEquals() {
         FixedDateTimeZone zone1 = new FixedDateTimeZone("A", "B", 1, 5);
         FixedDateTimeZone zone1b = new FixedDateTimeZone("A", "B", 1, 5);
         FixedDateTimeZone zone2 = new FixedDateTimeZone("A", "C", 1, 5);
