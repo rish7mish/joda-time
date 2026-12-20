@@ -335,37 +335,37 @@ public class TestDateTimeFormatterBuilder extends TestCase {
         }
     }
 
-    public void test_appendTimeZoneOffset_print_min1max1() throws IOException {
+    public void test_appendTimeZoneOffset_print_min1max1() {
         DateTimeFormatter f = new DateTimeFormatterBuilder().appendTimeZoneOffset("Z", true, 1, 1).toFormatter();
         assertPrint("+02", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_0200));
         assertPrint("+02", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_023012));
     }
 
-    public void test_appendTimeZoneOffset_print_min1max2() throws IOException {
+    public void test_appendTimeZoneOffset_print_min1max2() {
         DateTimeFormatter f = new DateTimeFormatterBuilder().appendTimeZoneOffset("Z", true, 1, 2).toFormatter();
         assertPrint("+02", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_0200));
         assertPrint("+02:30", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_023012));
     }
 
-    public void test_appendTimeZoneOffset_print_min1max3() throws IOException {
+    public void test_appendTimeZoneOffset_print_min1max3() {
         DateTimeFormatter f = new DateTimeFormatterBuilder().appendTimeZoneOffset("Z", true, 1, 3).toFormatter();
         assertPrint("+02", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_0200));
         assertPrint("+02:30:12", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_023012));
     }
 
-    public void test_appendTimeZoneOffset_print_min2max2() throws IOException {
+    public void test_appendTimeZoneOffset_print_min2max2() {
         DateTimeFormatter f = new DateTimeFormatterBuilder().appendTimeZoneOffset("Z", true, 2, 2).toFormatter();
         assertPrint("+02:00", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_0200));
         assertPrint("+02:30", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_023012));
     }
 
-    public void test_appendTimeZoneOffset_print_min2max3() throws IOException {
+    public void test_appendTimeZoneOffset_print_min2max3() {
         DateTimeFormatter f = new DateTimeFormatterBuilder().appendTimeZoneOffset("Z", true, 2, 3).toFormatter();
         assertPrint("+02:00", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_0200));
         assertPrint("+02:30:12", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_023012));
     }
 
-    public void test_appendTimeZoneOffset_print_min3max3() throws IOException {
+    public void test_appendTimeZoneOffset_print_min3max3() {
         DateTimeFormatter f = new DateTimeFormatterBuilder().appendTimeZoneOffset("Z", true, 3, 3).toFormatter();
         assertPrint("+02:00:00", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_0200));
         assertPrint("+02:30:12", f, new DateTime(2007, 3, 4, 0, 0, 0, OFFSET_023012));
