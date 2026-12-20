@@ -851,7 +851,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testForFields_time_m() {
-        DateTimeFieldType[] fields = new DateTimeFieldType[] {
+        DateTimeFieldType[] fields = {
                 DateTimeFieldType.millisOfSecond(),
         };
         int[] values = {40};
