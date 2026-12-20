@@ -837,7 +837,7 @@ public class PeriodFormatterBuilder {
         // optimise zero formatter case
         List<Object> pairs = iElementPairs;
         if (pairs.size() == 0) {
-            if (useAfter && useBefore == false) {
+            if (useAfter && !useBefore) {
                 Separator separator = new Separator(
                         text, finalText, variants,
                         Literal.EMPTY, Literal.EMPTY, useBefore, useAfter);
