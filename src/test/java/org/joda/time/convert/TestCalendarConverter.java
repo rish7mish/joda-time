@@ -89,7 +89,7 @@ public class TestCalendarConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetInstantMillis_Object_Chronology() throws Exception {
+    public void testGetInstantMillis_Object_Chronology() {
         GregorianCalendar cal = new GregorianCalendar();
         cal.setTime(new Date(123L));
         assertEquals(123L, CalendarConverter.INSTANCE.getInstantMillis(cal, JULIAN));
