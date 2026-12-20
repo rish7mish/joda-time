@@ -447,6 +447,7 @@ public class TestDateTimeZone extends TestCase {
             }
             @Override
             public void setRawOffset(int offsetMillis) {
+                // Intentionally empty: this test time zone has a fixed raw offset, so changes are ignored.
             }
             @Override
             public int getRawOffset() {
