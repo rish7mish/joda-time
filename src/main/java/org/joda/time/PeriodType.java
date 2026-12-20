@@ -558,7 +558,7 @@ public class PeriodType implements Serializable {
         if (list.remove(DurationFieldType.seconds()) == false) {
             type = type.withSecondsRemoved();
         }
-        if (list.remove(DurationFieldType.millis()) == false) {
+        if (!list.remove(DurationFieldType.millis())) {
             type = type.withMillisRemoved();
         }
         if (list.size() > 0) {
