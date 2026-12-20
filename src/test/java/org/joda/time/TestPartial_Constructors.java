@@ -199,7 +199,7 @@ public class TestPartial_Constructors extends TestCase {
             DateTimeFieldType.year(),
             DateTimeFieldType.weekyear()
         };
-        int[] values = new int[] {2005, 2006};
+        int[] values = {2005, 2006};
         Partial test = new Partial(types, values);
         assertEquals(ISO_UTC, test.getChronology());
         assertEquals(2, test.size());
