@@ -890,7 +890,7 @@ public class TestPeriodType extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIsSupported() throws Exception {
+    public void testIsSupported() {
         PeriodType type = PeriodType.dayTime().withMillisRemoved();
         assertEquals(false, type.isSupported(DurationFieldType.years()));
         assertEquals(false, type.isSupported(DurationFieldType.months()));
