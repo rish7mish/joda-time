@@ -349,7 +349,7 @@ public class TestLocalDate_Basics extends TestCase {
             DateTimeFieldType.monthOfYear(),
             DateTimeFieldType.dayOfMonth(),
         };
-        int[] values = new int[] {2005, 6, 2};
+        int[] values = {2005, 6, 2};
         Partial p = new Partial(types, values);
         assertEquals(0, test1.compareTo(p));
         assertEquals(0, test1.compareTo(new YearMonthDay(2005, 6, 2)));
