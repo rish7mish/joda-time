@@ -816,10 +816,6 @@ public class TestDateTimeZoneCutover extends TestCase {
 
     //-----------------------------------------------------------------------
     public void test_MoscowIsCorrect_Spring() {
-//      DateTime x = new DateTime(2007, 7, 1, 0, 0, 0, 0, ZONE_MOSCOW);
-//      System.out.println(ZONE_MOSCOW.nextTransition(x.getMillis()));
-//      DateTime y = new DateTime(ZONE_MOSCOW.nextTransition(x.getMillis()), ZONE_MOSCOW);
-//      System.out.println(y);
         DateTime pre = new DateTime(CUTOVER_MOSCOW_SPRING - 1L, ZONE_MOSCOW);
         assertEquals("2007-03-25T01:59:59.999+03:00", pre.toString());
         DateTime at = new DateTime(CUTOVER_MOSCOW_SPRING, ZONE_MOSCOW);
