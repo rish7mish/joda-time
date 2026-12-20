@@ -361,7 +361,7 @@ public class TestPartial_Constructors extends TestCase {
      */
     public void testConstructorEx8_TypeArray_intArray_duplicate() throws Throwable {
         int[] values = new int[] {1, 1, 1};
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.era(), DateTimeFieldType.year(), DateTimeFieldType.year() };
         try {
             new Partial(types, values);
