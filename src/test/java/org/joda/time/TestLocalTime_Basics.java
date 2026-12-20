@@ -345,7 +345,7 @@ public class TestLocalTime_Basics extends TestCase {
             DateTimeFieldType.secondOfMinute(),
             DateTimeFieldType.millisOfSecond(),
         };
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         Partial p = new Partial(types, values);
         assertEquals(0, test1.compareTo(p));
         assertEquals(0, test1.compareTo(new TimeOfDay(10, 20, 30, 40)));
