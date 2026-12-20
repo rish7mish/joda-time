@@ -1041,9 +1041,8 @@ public final class GJChronology extends AssembledChronology {
         public long add(long instant, int value) {
             if (instant >= iCutover) {
                 instant = iGregorianField.add(instant, value);
-                if (instant < iCutover) {
+                if (instant < iCutover && instant + iGapDuration < iCutover) {
                     // Only adjust if gap fully crossed.
-                    if (instant + iGapDuration < iCutover) {
                         if (iConvertByWeekyear) {
                             int wyear = iGregorianChronology.weekyear().get(instant);
                             if (wyear <= 0) {
@@ -1056,7 +1055,6 @@ public final class GJChronology extends AssembledChronology {
                             }
                         }
                         instant = gregorianToJulian(instant);
-                    }
                 }
             } else {
                 instant = iJulianField.add(instant, value);
