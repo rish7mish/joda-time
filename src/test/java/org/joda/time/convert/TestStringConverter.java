@@ -288,7 +288,7 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDurationMillis_Object1() throws Exception {
+    public void testGetDurationMillis_Object1() {
         long millis = StringConverter.INSTANCE.getDurationMillis("PT12.345S");
         assertEquals(12345, millis);
         
