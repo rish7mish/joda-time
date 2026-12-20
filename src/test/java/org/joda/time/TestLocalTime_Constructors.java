@@ -148,7 +148,7 @@ public class TestLocalTime_Constructors extends TestCase {
         assertEquals(expected, LocalTime.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_FromDateFields_null() throws Exception {
+    public void testFactory_FromDateFields_null() {
         try {
             LocalTime.fromDateFields((Date) null);
             fail();
