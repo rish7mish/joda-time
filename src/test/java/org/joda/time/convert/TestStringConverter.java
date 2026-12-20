@@ -106,12 +106,12 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(String.class, StringConverter.INSTANCE.getSupportedType());
     }
 
     //-----------------------------------------------------------------------
-    public void testGetInstantMillis_Object() throws Exception {
+    public void testGetInstantMillis_Object() {
         DateTime dt = new DateTime(2004, 6, 9, 12, 24, 48, 501, EIGHT);
         assertEquals(dt.getMillis(), StringConverter.INSTANCE.getInstantMillis("2004-06-09T12:24:48.501+08:00", ISO_EIGHT));
         
@@ -155,7 +155,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(dt.getMillis(), StringConverter.INSTANCE.getInstantMillis("2004-06-09T12:24:48.501", ISO));
     }
 
-    public void testGetInstantMillis_Object_Zone() throws Exception {
+    public void testGetInstantMillis_Object_Zone() {
         DateTime dt = new DateTime(2004, 6, 9, 12, 24, 48, 501, PARIS);
         assertEquals(dt.getMillis(), StringConverter.INSTANCE.getInstantMillis("2004-06-09T12:24:48.501+02:00", ISO_PARIS));
         
@@ -169,7 +169,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(dt.getMillis(), StringConverter.INSTANCE.getInstantMillis("2004-06-09T12:24:48.501", ISO_LONDON));
     }
 
-    public void testGetInstantMillis_Object_Chronology() throws Exception {
+    public void testGetInstantMillis_Object_Chronology() {
         DateTime dt = new DateTime(2004, 6, 9, 12, 24, 48, 501, JulianChronology.getInstance(LONDON));
         assertEquals(dt.getMillis(), StringConverter.INSTANCE.getInstantMillis("2004-06-09T12:24:48.501+01:00", JULIAN));
     }
@@ -186,14 +186,14 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetChronology_Object_Zone() throws Exception {
+    public void testGetChronology_Object_Zone() {
         assertEquals(ISOChronology.getInstance(PARIS), StringConverter.INSTANCE.getChronology("2004-06-09T12:24:48.501+01:00", PARIS));
         assertEquals(ISOChronology.getInstance(PARIS), StringConverter.INSTANCE.getChronology("2004-06-09T12:24:48.501", PARIS));
         assertEquals(ISOChronology.getInstance(LONDON), StringConverter.INSTANCE.getChronology("2004-06-09T12:24:48.501+01:00", (DateTimeZone) null));
         assertEquals(ISOChronology.getInstance(LONDON), StringConverter.INSTANCE.getChronology("2004-06-09T12:24:48.501", (DateTimeZone) null));
     }
 
-    public void testGetChronology_Object_Chronology() throws Exception {
+    public void testGetChronology_Object_Chronology() {
         assertEquals(JulianChronology.getInstance(LONDON), StringConverter.INSTANCE.getChronology("2004-06-09T12:24:48.501+01:00", JULIAN));
         assertEquals(JulianChronology.getInstance(LONDON), StringConverter.INSTANCE.getChronology("2004-06-09T12:24:48.501", JULIAN));
         assertEquals(ISOChronology.getInstance(LONDON), StringConverter.INSTANCE.getChronology("2004-06-09T12:24:48.501+01:00", (Chronology) null));
@@ -201,7 +201,7 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPartialValues() throws Exception {
+    public void testGetPartialValues() {
         TimeOfDay tod = new TimeOfDay();
         int[] expected = new int[] {3, 4, 5, 6};
         int[] actual = StringConverter.INSTANCE.getPartialValues(tod, "T03:04:05.006", ISOChronology.getInstance());
@@ -209,13 +209,13 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDateTime() throws Exception {
+    public void testGetDateTime() {
         DateTime base = new DateTime(2004, 6, 9, 12, 24, 48, 501, PARIS);
         DateTime test = new DateTime(base.toString(), PARIS);
         assertEquals(base, test);
     }
 
-    public void testGetDateTime1() throws Exception {
+    public void testGetDateTime1() {
         DateTime test = new DateTime("2004-06-09T12:24:48.501+01:00");
         assertEquals(2004, test.getYear());
         assertEquals(6, test.getMonthOfYear());
@@ -227,7 +227,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(LONDON, test.getZone());
     }
 
-    public void testGetDateTime2() throws Exception {
+    public void testGetDateTime2() {
         DateTime test = new DateTime("2004-06-09T12:24:48.501");
         assertEquals(2004, test.getYear());
         assertEquals(6, test.getMonthOfYear());
@@ -239,7 +239,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(LONDON, test.getZone());
     }
 
-    public void testGetDateTime3() throws Exception {
+    public void testGetDateTime3() {
         DateTime test = new DateTime("2004-06-09T12:24:48.501+02:00", PARIS);
         assertEquals(2004, test.getYear());
         assertEquals(6, test.getMonthOfYear());
@@ -251,7 +251,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(PARIS, test.getZone());
     }
 
-    public void testGetDateTime4() throws Exception {
+    public void testGetDateTime4() {
         DateTime test = new DateTime("2004-06-09T12:24:48.501", PARIS);
         assertEquals(2004, test.getYear());
         assertEquals(6, test.getMonthOfYear());
@@ -263,7 +263,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(PARIS, test.getZone());
     }
 
-    public void testGetDateTime5() throws Exception {
+    public void testGetDateTime5() {
         DateTime test = new DateTime("2004-06-09T12:24:48.501+02:00", JulianChronology.getInstance(PARIS));
         assertEquals(2004, test.getYear());
         assertEquals(6, test.getMonthOfYear());
@@ -275,7 +275,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(PARIS, test.getZone());
     }
 
-    public void testGetDateTime6() throws Exception {
+    public void testGetDateTime6() {
         DateTime test = new DateTime("2004-06-09T12:24:48.501", JulianChronology.getInstance(PARIS));
         assertEquals(2004, test.getYear());
         assertEquals(6, test.getMonthOfYear());
@@ -288,7 +288,7 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDurationMillis_Object1() throws Exception {
+    public void testGetDurationMillis_Object1() {
         long millis = StringConverter.INSTANCE.getDurationMillis("PT12.345S");
         assertEquals(12345, millis);
         
@@ -317,7 +317,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(12345, millis);
     }
 
-    public void testGetDurationMillis_Object2() throws Exception {
+    public void testGetDurationMillis_Object2() {
         try {
             StringConverter.INSTANCE.getDurationMillis("P2Y6M9DXYZ");
             fail();
@@ -357,12 +357,12 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         assertEquals(PeriodType.standard(),
             StringConverter.INSTANCE.getPeriodType("P2Y6M9D"));
     }
 
-    public void testSetIntoPeriod_Object1() throws Exception {
+    public void testSetIntoPeriod_Object1() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearMonthDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y6M9DT12H24M48S", null);
         assertEquals(2, m.getYears());
@@ -374,7 +374,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(0, m.getMillis());
     }
 
-    public void testSetIntoPeriod_Object2() throws Exception {
+    public void testSetIntoPeriod_Object2() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearWeekDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y4W3DT12H24M48S", null);
         assertEquals(2, m.getYears());
@@ -386,7 +386,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(0, m.getMillis());
     }        
 
-    public void testSetIntoPeriod_Object3() throws Exception {
+    public void testSetIntoPeriod_Object3() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearWeekDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y4W3DT12H24M48.034S", null);
         assertEquals(2, m.getYears());
@@ -398,7 +398,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(34, m.getMillis());
     }        
 
-    public void testSetIntoPeriod_Object4() throws Exception {
+    public void testSetIntoPeriod_Object4() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearWeekDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y4W3DT12H24M.056S", null);
         assertEquals(2, m.getYears());
@@ -410,7 +410,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(56, m.getMillis());
     }        
 
-    public void testSetIntoPeriod_Object5() throws Exception {
+    public void testSetIntoPeriod_Object5() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearWeekDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y4W3DT12H24M56.S", null);
         assertEquals(2, m.getYears());
@@ -422,7 +422,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(0, m.getMillis());
     }        
 
-    public void testSetIntoPeriod_Object6() throws Exception {
+    public void testSetIntoPeriod_Object6() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearWeekDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y4W3DT12H24M56.1234567S", null);
         assertEquals(2, m.getYears());
@@ -434,7 +434,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(123, m.getMillis());
     }        
 
-    public void testSetIntoPeriod_Object7() throws Exception {
+    public void testSetIntoPeriod_Object7() {
         MutablePeriod m = new MutablePeriod(1, 0, 1, 1, 1, 1, 1, 1, PeriodType.yearWeekDayTime());
         StringConverter.INSTANCE.setInto(m, "P2Y4W3D", null);
         assertEquals(2, m.getYears());
@@ -446,7 +446,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(0, m.getMillis());
     }        
 
-    public void testSetIntoPeriod_Object8() throws Exception {
+    public void testSetIntoPeriod_Object8() {
         MutablePeriod m = new MutablePeriod();
         try {
             StringConverter.INSTANCE.setInto(m, "", null);
@@ -469,11 +469,11 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIsReadableInterval_Object_Chronology() throws Exception {
+    public void testIsReadableInterval_Object_Chronology() {
         assertEquals(false, StringConverter.INSTANCE.isReadableInterval("", null));
     }
 
-    public void testSetIntoInterval_Object_Chronology1() throws Exception {
+    public void testSetIntoInterval_Object_Chronology1() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2004-06-09/P1Y2M", null);
         assertEquals(new DateTime(2004, 6, 9, 0, 0, 0, 0), m.getStart());
@@ -481,7 +481,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology2() throws Exception {
+    public void testSetIntoInterval_Object_Chronology2() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "P1Y2M/2004-06-09", null);
         assertEquals(new DateTime(2003, 4, 9, 0, 0, 0, 0), m.getStart());
@@ -489,7 +489,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology3() throws Exception {
+    public void testSetIntoInterval_Object_Chronology3() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2003-08-09/2004-06-09", null);
         assertEquals(new DateTime(2003, 8, 9, 0, 0, 0, 0), m.getStart());
@@ -497,7 +497,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology4() throws Exception {
+    public void testSetIntoInterval_Object_Chronology4() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2004-06-09T+06:00/P1Y2M", null);
         assertEquals(new DateTime(2004, 6, 9, 0, 0, 0, 0, SIX).withChronology(null), m.getStart());
@@ -505,7 +505,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology5() throws Exception {
+    public void testSetIntoInterval_Object_Chronology5() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "P1Y2M/2004-06-09T+06:00", null);
         assertEquals(new DateTime(2003, 4, 9, 0, 0, 0, 0, SIX).withChronology(null), m.getStart());
@@ -513,7 +513,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology6() throws Exception {
+    public void testSetIntoInterval_Object_Chronology6() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2003-08-09T+06:00/2004-06-09T+07:00", null);
         assertEquals(new DateTime(2003, 8, 9, 0, 0, 0, 0, SIX).withChronology(null), m.getStart());
@@ -521,7 +521,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology7() throws Exception {
+    public void testSetIntoInterval_Object_Chronology7() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2003-08-09/2004-06-09", BuddhistChronology.getInstance());
         assertEquals(new DateTime(2003, 8, 9, 0, 0, 0, 0, BuddhistChronology.getInstance()), m.getStart());
@@ -529,7 +529,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(BuddhistChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology8() throws Exception {
+    public void testSetIntoInterval_Object_Chronology8() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2003-08-09T+06:00/2004-06-09T+07:00", BuddhistChronology.getInstance(EIGHT));
         assertEquals(new DateTime(2003, 8, 9, 0, 0, 0, 0, BuddhistChronology.getInstance(SIX)).withZone(EIGHT), m.getStart());
@@ -537,7 +537,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(BuddhistChronology.getInstance(EIGHT), m.getChronology());
     }
 
-    public void testSetIntoIntervalEx_Object_Chronology1() throws Exception {
+    public void testSetIntoIntervalEx_Object_Chronology1() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         try {
             StringConverter.INSTANCE.setInto(m, "", null);
@@ -545,7 +545,7 @@ public class TestStringConverter extends TestCase {
         } catch (IllegalArgumentException ex) {}
     }
 
-    public void testSetIntoIntervalEx_Object_Chronology2() throws Exception {
+    public void testSetIntoIntervalEx_Object_Chronology2() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         try {
             StringConverter.INSTANCE.setInto(m, "/", null);
@@ -553,7 +553,7 @@ public class TestStringConverter extends TestCase {
         } catch (IllegalArgumentException ex) {}
     }
 
-    public void testSetIntoIntervalEx_Object_Chronology3() throws Exception {
+    public void testSetIntoIntervalEx_Object_Chronology3() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         try {
             StringConverter.INSTANCE.setInto(m, "P1Y/", null);
@@ -561,7 +561,7 @@ public class TestStringConverter extends TestCase {
         } catch (IllegalArgumentException ex) {}
     }
 
-    public void testSetIntoIntervalEx_Object_Chronology4() throws Exception {
+    public void testSetIntoIntervalEx_Object_Chronology4() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         try {
             StringConverter.INSTANCE.setInto(m, "/P1Y", null);
@@ -569,7 +569,7 @@ public class TestStringConverter extends TestCase {
         } catch (IllegalArgumentException ex) {}
     }
 
-    public void testSetIntoIntervalEx_Object_Chronology5() throws Exception {
+    public void testSetIntoIntervalEx_Object_Chronology5() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         try {
             StringConverter.INSTANCE.setInto(m, "P1Y/P2Y", null);
