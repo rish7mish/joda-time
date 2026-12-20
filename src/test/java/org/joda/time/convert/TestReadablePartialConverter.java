@@ -87,7 +87,7 @@ public class TestReadablePartialConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadablePartial.class, ReadablePartialConverter.INSTANCE.getSupportedType());
     }
 
