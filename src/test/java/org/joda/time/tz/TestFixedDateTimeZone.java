@@ -69,7 +69,7 @@ public class TestFixedDateTimeZone extends TestCase {
         assertEquals(false, zone1.equals(zone4));
     }
 
-    public void testHashCode() throws Exception {
+    public void testHashCode() {
         FixedDateTimeZone zone1 = new FixedDateTimeZone("A", "B", 1, 5);
         FixedDateTimeZone zone1b = new FixedDateTimeZone("A", "B", 1, 5);
         FixedDateTimeZone zone2 = new FixedDateTimeZone("A", "C", 1, 5);
