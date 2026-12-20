@@ -1139,10 +1139,8 @@ public class PeriodFormatterBuilder {
                     return position + text1.length();
                 }
             }
-            if (periodStr.regionMatches(true, position, text2, 0, text2.length())) {
-                if (!matchesOtherAffix(text2.length(), periodStr, position)) {
-                    return position + text2.length();
-                }
+            if (periodStr.regionMatches(true, position, text2, 0, text2.length()) && !matchesOtherAffix(text2.length(), periodStr, position)) {
+                return position + text2.length();
             }
 
             return ~position;
