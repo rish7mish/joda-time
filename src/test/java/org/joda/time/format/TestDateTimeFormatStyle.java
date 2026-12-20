@@ -358,7 +358,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_mediumFullDateTime() throws Exception {
+    public void testForStyle_mediumFullDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("MF");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.FULL, UK).format(dt.toDate());
