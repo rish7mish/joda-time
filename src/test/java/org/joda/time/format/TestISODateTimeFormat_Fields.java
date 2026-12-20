@@ -598,7 +598,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
     //-----------------------------------------------------------------------
     //-----------------------------------------------------------------------
     public void testForFields_time_HMSm() {
-        DateTimeFieldType[] fields = new DateTimeFieldType[] {
+        DateTimeFieldType[] fields = {
                 DateTimeFieldType.hourOfDay(),
                 DateTimeFieldType.minuteOfHour(),
                 DateTimeFieldType.secondOfMinute(),
