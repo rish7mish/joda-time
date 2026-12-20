@@ -2403,10 +2403,8 @@ public class DateTimeFormatterBuilder {
             String best = null;
             for (int i = 0; i < suffixSet.size(); i++) {
                 String suffix = suffixSet.get(i);
-                if (csStartsWith(text, pos, suffix)) {
-                    if (best == null || suffix.length() > best.length()) {
-                        best = suffix;
-                    }
+                if (csStartsWith(text, pos, suffix) && (best == null || suffix.length() > best.length())) {
+                    best = suffix;
                 }
             }
             // if found then store, else fail
