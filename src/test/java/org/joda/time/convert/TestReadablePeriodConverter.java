@@ -94,7 +94,7 @@ public class TestReadablePeriodConverter extends TestCase {
             ReadablePeriodConverter.INSTANCE.getPeriodType(new Period(123L, PeriodType.yearMonthDayTime())));
     }
 
-    public void testSetInto_Object() throws Exception {
+    public void testSetInto_Object() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearMonthDayTime());
         ReadablePeriodConverter.INSTANCE.setInto(m, new Period(0, 0, 0, 3, 0, 4, 0, 5), null);
         assertEquals(0, m.getYears());
