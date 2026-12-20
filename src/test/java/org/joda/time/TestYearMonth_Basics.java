@@ -241,7 +241,7 @@ public class TestYearMonth_Basics extends TestCase {
             DateTimeFieldType.year(),
             DateTimeFieldType.monthOfYear(),
         };
-        int[] values = new int[] {2005, 6};
+        int[] values = {2005, 6};
         Partial p = new Partial(types, values);
         assertEquals(0, test1.compareTo(p));
         try {
