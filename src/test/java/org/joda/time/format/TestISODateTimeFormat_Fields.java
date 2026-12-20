@@ -321,7 +321,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
                 DateTimeFieldType.weekOfWeekyear(),
                 DateTimeFieldType.dayOfWeek(),
         };
-        int[] values = new int[] {2005, 8, 5};
+        int[] values = {2005, 8, 5};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, true);
         assertEquals("2005-W08-5", f.print(new Partial(fields, values)));
