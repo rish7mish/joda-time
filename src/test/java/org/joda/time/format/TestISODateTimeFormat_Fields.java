@@ -1126,7 +1126,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
                 DateTimeFieldType.dayOfMonth(),
                 DateTimeFieldType.minuteOfHour(),
         };
-        int[] values = new int[] {25, 20};
+        int[] values = {25, 20};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, false);
         assertEquals("---25T-20", f.print(new Partial(fields, values)));
