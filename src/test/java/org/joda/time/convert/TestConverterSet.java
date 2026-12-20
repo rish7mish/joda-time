@@ -85,7 +85,7 @@ public class TestConverterSet extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testBigHashtable() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
@@ -112,7 +112,7 @@ public class TestConverterSet extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testAddNullRemoved1() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
@@ -122,7 +122,7 @@ public class TestConverterSet extends TestCase {
     }
 
     public void testAddNullRemoved2() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
@@ -131,7 +131,7 @@ public class TestConverterSet extends TestCase {
     }
 
     public void testAddNullRemoved3() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
@@ -143,7 +143,7 @@ public class TestConverterSet extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testRemoveNullRemoved1() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
@@ -153,7 +153,7 @@ public class TestConverterSet extends TestCase {
     }
 
     public void testRemoveNullRemoved2() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
@@ -163,7 +163,7 @@ public class TestConverterSet extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testRemoveBadIndex1() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
@@ -175,7 +175,7 @@ public class TestConverterSet extends TestCase {
     }
 
     public void testRemoveBadIndex2() {
-        Converter[] array = new Converter[] {
+        Converter[] array = {
             c1, c2, c3, c4,
         };
         ConverterSet set = new ConverterSet(array);
