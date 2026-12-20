@@ -231,7 +231,7 @@ public class TestBaseDateTimeField extends TestCase {
 
     public void test_addWrapField_RP_int_intarray_int() {
         BaseDateTimeField field = new MockBaseDateTimeField();
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         int[] expected = new int[] {10, 20, 30, 40};
         int[] result = field.addWrapField(new TimeOfDay(), 2, values, 0);
         assertEquals(true, Arrays.equals(result, expected));
