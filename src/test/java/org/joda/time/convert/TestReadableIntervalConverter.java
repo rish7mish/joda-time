@@ -137,7 +137,7 @@ public class TestReadableIntervalConverter extends TestCase {
         assertEquals(true, ReadableIntervalConverter.INSTANCE.isReadableInterval(i, null));
     }
 
-    public void testSetIntoInterval_Object1() throws Exception {
+    public void testSetIntoInterval_Object1() {
         Interval i = new Interval(0L, 123L, CopticChronology.getInstance());
         MutableInterval m = new MutableInterval(-1000L, 1000L, BuddhistChronology.getInstance());
         ReadableIntervalConverter.INSTANCE.setInto(m, i, null);
