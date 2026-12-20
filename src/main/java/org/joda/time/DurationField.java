@@ -296,7 +296,6 @@ public abstract class DurationField implements Comparable<DurationField> {
 //     *
 //     * @param value the duration value to use for selecting a unit name
 //     */
-//    //String getUnitName(long value);
 //
 //    /**
 //     * Get the maximum length string returned by getUnitName.
