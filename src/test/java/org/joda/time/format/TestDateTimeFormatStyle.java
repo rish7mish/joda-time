@@ -347,7 +347,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_mediumLongDateTime() throws Exception {
+    public void testForStyle_mediumLongDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("ML");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.LONG, UK).format(dt.toDate());
