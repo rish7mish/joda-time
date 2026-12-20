@@ -360,7 +360,7 @@ public class TestPartial_Constructors extends TestCase {
      * Test constructor
      */
     public void testConstructorEx8_TypeArray_intArray_duplicate() throws Throwable {
-        int[] values = new int[] {1, 1, 1};
+        int[] values = {1, 1, 1};
         DateTimeFieldType[] types = {
             DateTimeFieldType.era(), DateTimeFieldType.year(), DateTimeFieldType.year() };
         try {
