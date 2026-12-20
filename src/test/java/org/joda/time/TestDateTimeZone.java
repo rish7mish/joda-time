@@ -89,17 +89,6 @@ public class TestDateTimeZone extends TestCase {
     private long TEST_TIME_WINTER =
             (y2002days + 9L -1L) * DateTimeConstants.MILLIS_PER_DAY;
             
-//    // 2002-04-05 Fri
-//    private long TEST_TIME1 =
-//            (y2002days + 31L + 28L + 31L + 5L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//            + 12L * DateTimeConstants.MILLIS_PER_HOUR
-//            + 24L * DateTimeConstants.MILLIS_PER_MINUTE;
-//        
-//    // 2003-05-06 Tue
-//    private long TEST_TIME2 =
-//            (y2003days + 31L + 28L + 31L + 30L + 6L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//            + 14L * DateTimeConstants.MILLIS_PER_HOUR
-//            + 28L * DateTimeConstants.MILLIS_PER_MINUTE;
     
     private static final Policy RESTRICT;
     private static final Policy ALLOW;
