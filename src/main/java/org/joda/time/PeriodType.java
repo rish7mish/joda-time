@@ -549,7 +549,7 @@ public class PeriodType implements Serializable {
         if (list.remove(DurationFieldType.days()) == false) {
             type = type.withDaysRemoved();
         }
-        if (list.remove(DurationFieldType.hours()) == false) {
+        if (!list.remove(DurationFieldType.hours())) {
             type = type.withHoursRemoved();
         }
         if (!list.remove(DurationFieldType.minutes())) {
