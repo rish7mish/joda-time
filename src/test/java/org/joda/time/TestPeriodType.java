@@ -528,7 +528,7 @@ public class TestPeriodType extends TestCase {
             DurationFieldType.days(),  // adding this makes this test unique, so cache is not pre-populated
             DurationFieldType.months(),
         };
-        DurationFieldType[] types2 = new DurationFieldType[] {
+        DurationFieldType[] types2 = {
             DurationFieldType.months(),
             DurationFieldType.days(),
             DurationFieldType.weeks(),
