@@ -103,7 +103,7 @@ public class TestTimeOfDay_Constructors extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testFactory_FromCalendarFields() throws Exception {
+    public void testFactory_FromCalendarFields() {
         GregorianCalendar cal = new GregorianCalendar(1970, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         TimeOfDay expected = new TimeOfDay(4, 5, 6, 7);
@@ -115,21 +115,21 @@ public class TestTimeOfDay_Constructors extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testFactory_FromDateFields_after1970() throws Exception {
+    public void testFactory_FromDateFields_after1970() {
         GregorianCalendar cal = new GregorianCalendar(1970, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         TimeOfDay expected = new TimeOfDay(4, 5, 6, 7);
         assertEquals(expected, TimeOfDay.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_FromDateFields_before1970() throws Exception {
+    public void testFactory_FromDateFields_before1970() {
         GregorianCalendar cal = new GregorianCalendar(1969, 1, 3, 4, 5, 6);
         cal.set(Calendar.MILLISECOND, 7);
         TimeOfDay expected = new TimeOfDay(4, 5, 6, 7);
         assertEquals(expected, TimeOfDay.fromDateFields(cal.getTime()));
     }
 
-    public void testFactory_FromDateFields_null() throws Exception {
+    public void testFactory_FromDateFields_null() {
         try {
             TimeOfDay.fromDateFields(null);
             fail();
