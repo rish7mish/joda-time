@@ -499,15 +499,5 @@ public class TestSerialization extends TestCase {
 //        store(test, "Duration.dat");
 //    }
 
-//    private void store(Serializable test, String filename) throws Exception {
-//        FileOutputStream fos = new FileOutputStream("src/test/resources/" + filename);
-//        ObjectOutputStream oos = new ObjectOutputStream(fos);
-//        try {
-//            oos.writeObject(test);
-//        } finally {
-//            oos.close();
-//        }
-//        oos.close();
-//    }
 
 }
