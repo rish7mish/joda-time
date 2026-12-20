@@ -336,7 +336,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_mediumShortDateTime() throws Exception {
+    public void testForStyle_mediumShortDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("MS");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT, UK).format(dt.toDate());
