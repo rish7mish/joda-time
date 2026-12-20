@@ -324,7 +324,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_shortFullDateTime() throws Exception {
+    public void testForStyle_shortFullDateTime() {
         DateTimeFormatter f = DateTimeFormat.forStyle("SF");
         DateTime dt = new DateTime(2004, 6, 9, 10, 20, 30, 0);
         String expect = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.FULL, UK).format(dt.toDate());
