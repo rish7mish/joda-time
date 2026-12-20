@@ -96,7 +96,7 @@ public class TestLongConverter extends TestCase {
         assertEquals(ISO, LongConverter.INSTANCE.getChronology(new Long(123L), (DateTimeZone) null));
     }
 
-    public void testGetChronology_Object_Chronology() throws Exception {
+    public void testGetChronology_Object_Chronology() {
         assertEquals(JULIAN, LongConverter.INSTANCE.getChronology(new Long(123L), JULIAN));
         assertEquals(ISO, LongConverter.INSTANCE.getChronology(new Long(123L), (Chronology) null));
     }
