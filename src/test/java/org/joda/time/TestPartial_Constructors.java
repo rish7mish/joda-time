@@ -283,7 +283,7 @@ public class TestPartial_Constructors extends TestCase {
      */
     public void testConstructorEx7_TypeArray_intArray_inOrder() throws Throwable {
         int[] values = new int[] {1, 1, 1};
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.dayOfMonth(), DateTimeFieldType.year(), DateTimeFieldType.monthOfYear() };
         try {
             new Partial(types, values);
