@@ -47,6 +47,7 @@ public class TestDateTimeFieldType extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // No per-test state needs initialising, so nothing to set up.
     }
 
     @Override
