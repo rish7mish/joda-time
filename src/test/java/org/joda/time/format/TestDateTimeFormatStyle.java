@@ -222,7 +222,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_longDate() throws Exception {
+    public void testForStyle_longDate() {
         DateTimeFormatter f = DateTimeFormat.longDate();
         DateTimeFormatter g = DateTimeFormat.forStyle("L-");
         assertSame(g, f);
