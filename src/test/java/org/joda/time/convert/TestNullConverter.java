@@ -165,7 +165,7 @@ public class TestNullConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIsReadableInterval_Object_Chronology() throws Exception {
+    public void testIsReadableInterval_Object_Chronology() {
         assertEquals(false, NullConverter.INSTANCE.isReadableInterval(null, null));
     }
 
