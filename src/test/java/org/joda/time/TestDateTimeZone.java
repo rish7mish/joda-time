@@ -1312,7 +1312,7 @@ public class TestDateTimeZone extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testIdNotAutoMapped_Asia_Yangon() throws Exception {
+    public void testIdNotAutoMapped_Asia_Yangon() {
         DateTimeZone zoneOld = DateTimeZone.forID("Asia/Rangoon");
         assertEquals(zoneOld.getID(), "Asia/Yangon");
 
