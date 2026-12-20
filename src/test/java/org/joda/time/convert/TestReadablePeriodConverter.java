@@ -82,19 +82,19 @@ public class TestReadablePeriodConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadablePeriod.class, ReadablePeriodConverter.INSTANCE.getSupportedType());
     }
 
     //-----------------------------------------------------------------------
-    public void testGetPeriodType_Object() throws Exception {
+    public void testGetPeriodType_Object() {
         assertEquals(PeriodType.standard(),
             ReadablePeriodConverter.INSTANCE.getPeriodType(new Period(123L, PeriodType.standard())));
         assertEquals(PeriodType.yearMonthDayTime(),
             ReadablePeriodConverter.INSTANCE.getPeriodType(new Period(123L, PeriodType.yearMonthDayTime())));
     }
 
-    public void testSetInto_Object() throws Exception {
+    public void testSetInto_Object() {
         MutablePeriod m = new MutablePeriod(PeriodType.yearMonthDayTime());
         ReadablePeriodConverter.INSTANCE.setInto(m, new Period(0, 0, 0, 3, 0, 4, 0, 5), null);
         assertEquals(0, m.getYears());
