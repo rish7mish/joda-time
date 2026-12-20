@@ -121,7 +121,6 @@ public class TestDateTimeZone extends TestCase {
                     return false;
                 }
                 return true;
-//                return super.implies(domain, permission);
             }
         };
         ALLOW = new Policy() {
