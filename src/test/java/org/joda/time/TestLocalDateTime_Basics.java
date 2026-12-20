@@ -61,15 +61,6 @@ public class TestLocalDateTime_Basics extends TestCase {
     private static final Chronology BUDDHIST_LONDON = BuddhistChronology.getInstance(LONDON);
     private static final Chronology BUDDHIST_TOKYO = BuddhistChronology.getInstance(TOKYO);
 
-//    private long TEST_TIME1 =
-//        (31L + 28L + 31L + 6L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//        + 12L * DateTimeConstants.MILLIS_PER_HOUR
-//        + 24L * DateTimeConstants.MILLIS_PER_MINUTE;
-//
-//    private long TEST_TIME2 =
-//        (365L + 31L + 28L + 31L + 30L + 7L -1L) * DateTimeConstants.MILLIS_PER_DAY
-//        + 14L * DateTimeConstants.MILLIS_PER_HOUR
-//        + 28L * DateTimeConstants.MILLIS_PER_MINUTE;
 
     private int MILLIS_OF_DAY_UTC =
         (int) (10L * DateTimeConstants.MILLIS_PER_HOUR
@@ -350,13 +341,13 @@ public class TestLocalDateTime_Basics extends TestCase {
         assertEquals(+1, test3.compareTo(test1));
         assertEquals(0, test3.compareTo(test2));
         
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.monthOfYear(),
             DateTimeFieldType.dayOfMonth(),
             DateTimeFieldType.millisOfDay(),
         };
-        int[] values = new int[] {2005, 6, 2, MILLIS_OF_DAY_UTC};
+        int[] values = {2005, 6, 2, MILLIS_OF_DAY_UTC};
         Partial p = new Partial(types, values);
         assertEquals(0, test1.compareTo(p));
         try {
