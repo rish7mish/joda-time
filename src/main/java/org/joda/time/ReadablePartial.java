@@ -149,30 +149,6 @@ public interface ReadablePartial extends Comparable<ReadablePartial> {
     int hashCode();
 
     //-----------------------------------------------------------------------
-//  This is commented out to improve backwards compatibility
-//    /**
-//     * Compares this partial with another returning an integer
-//     * indicating the order.
-//     * <p>
-//     * The fields are compared in order, from largest to smallest.
-//     * The first field that is non-equal is used to determine the result.
-//     * Thus a year-hour partial will first be compared on the year, and then
-//     * on the hour.
-//     * <p>
-//     * The specified object must be a partial instance whose field types
-//     * match those of this partial. If the partial instance has different
-//     * fields then a {@code ClassCastException} is thrown.
-//     *
-//     * @param partial  an object to check against
-//     * @return negative if this is less, zero if equal, positive if greater
-//     * @throws ClassCastException if the partial is the wrong class
-//     *  or if it has field types that don't match
-//     * @throws NullPointerException if the partial is null
-//     * @since 2.0, previously on {@code AbstractPartial}
-//     */
-//    int compareTo(ReadablePartial partial);
-
-    //-----------------------------------------------------------------------
     /**
      * Get the value as a String in a recognisable ISO8601 format, only
      * displaying supported fields.
