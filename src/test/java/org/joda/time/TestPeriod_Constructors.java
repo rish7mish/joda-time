@@ -1548,7 +1548,7 @@ public class TestPeriod_Constructors extends TestCase {
     }
 
     public void testFactoryFieldDifference5() throws Throwable {
-        DateTimeFieldType[] types = new DateTimeFieldType[] {
+        DateTimeFieldType[] types = {
             DateTimeFieldType.year(),
             DateTimeFieldType.dayOfMonth(),
             DateTimeFieldType.dayOfWeek(),
