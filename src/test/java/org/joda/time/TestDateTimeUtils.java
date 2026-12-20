@@ -99,6 +99,7 @@ public class TestDateTimeUtils extends TestCase {
             }
             @Override
             public void refresh() {
+                // Intentionally empty: the test policy is fixed in code, so there is nothing to reload.
             }
             @Override
             public boolean implies(ProtectionDomain domain, Permission permission) {
@@ -118,6 +119,7 @@ public class TestDateTimeUtils extends TestCase {
             }
             @Override
             public void refresh() {
+                // no-op: policy reloading is not needed for this test policy
             }
         };
     }
@@ -136,10 +138,12 @@ public class TestDateTimeUtils extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // Intentionally empty: this test needs no per-test setup beyond the superclass behaviour.
     }
 
     @Override
     protected void tearDown() throws Exception {
+        // Intentionally empty: this test holds no resources that need releasing after each test.
     }
 
     //-----------------------------------------------------------------------
