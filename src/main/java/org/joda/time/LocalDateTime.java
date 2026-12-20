@@ -524,7 +524,7 @@ public final class LocalDateTime
         if (iChronology == null) {
             return new LocalDateTime(iLocalMillis, ISOChronology.getInstanceUTC());
         }
-        if (DateTimeZone.UTC.equals(iChronology.getZone()) == false) {
+        if (!DateTimeZone.UTC.equals(iChronology.getZone())) {
             return new LocalDateTime(iLocalMillis, iChronology.withUTC());
         }
         return this;
@@ -881,7 +881,7 @@ public final class LocalDateTime
                 check = LocalDateTime.fromCalendarFields(calendar);
             }
             // move back in units of one second until date wrong
-            while (check.isBefore(this) == false) {
+            while (!check.isBefore(this)) {
                 calendar.setTimeInMillis(calendar.getTimeInMillis() - 1000);
                 check = LocalDateTime.fromCalendarFields(calendar);
             }
@@ -1534,7 +1534,7 @@ public final class LocalDateTime
         if (fieldType == null) {
             throw new IllegalArgumentException("The DateTimeFieldType must not be null");
         }
-        if (isSupported(fieldType) == false) {
+        if (!isSupported(fieldType)) {
             throw new IllegalArgumentException("Field '" + fieldType + "' is not supported");
         }
         return new Property(this, fieldType.getField(getChronology()));
