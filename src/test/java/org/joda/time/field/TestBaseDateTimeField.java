@@ -170,7 +170,7 @@ public class TestBaseDateTimeField extends TestCase {
     }
 
     public void test_add_RP_int_intarray_int() {
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         int[] expected = new int[] {10, 20, 30, 40};
         BaseDateTimeField field = new MockStandardBaseDateTimeField();
         int[] result = field.add(new TimeOfDay(), 2, values, 0);
