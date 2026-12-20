@@ -86,7 +86,7 @@ public class TestReadableIntervalConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadableInterval.class, ReadableIntervalConverter.INSTANCE.getSupportedType());
     }
 
