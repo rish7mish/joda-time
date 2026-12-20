@@ -99,7 +99,7 @@ public class TestDateConverter extends TestCase {
         assertEquals(ISO, DateConverter.INSTANCE.getChronology(new Date(123L), (DateTimeZone) null));
     }
 
-    public void testGetChronology_Object_Chronology() throws Exception {
+    public void testGetChronology_Object_Chronology() {
         assertEquals(JULIAN, DateConverter.INSTANCE.getChronology(new Date(123L), JULIAN));
         assertEquals(ISO, DateConverter.INSTANCE.getChronology(new Date(123L), (Chronology) null));
     }
