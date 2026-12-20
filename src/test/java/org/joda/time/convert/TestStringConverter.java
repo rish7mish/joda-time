@@ -497,7 +497,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(ISOChronology.getInstance(), m.getChronology());
     }
 
-    public void testSetIntoInterval_Object_Chronology4() throws Exception {
+    public void testSetIntoInterval_Object_Chronology4() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         StringConverter.INSTANCE.setInto(m, "2004-06-09T+06:00/P1Y2M", null);
         assertEquals(new DateTime(2004, 6, 9, 0, 0, 0, 0, SIX).withChronology(null), m.getStart());
