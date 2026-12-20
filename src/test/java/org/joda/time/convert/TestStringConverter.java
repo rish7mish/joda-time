@@ -111,7 +111,7 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetInstantMillis_Object() throws Exception {
+    public void testGetInstantMillis_Object() {
         DateTime dt = new DateTime(2004, 6, 9, 12, 24, 48, 501, EIGHT);
         assertEquals(dt.getMillis(), StringConverter.INSTANCE.getInstantMillis("2004-06-09T12:24:48.501+08:00", ISO_EIGHT));
         
