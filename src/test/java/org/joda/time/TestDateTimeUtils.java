@@ -140,6 +140,7 @@ public class TestDateTimeUtils extends TestCase {
 
     @Override
     protected void tearDown() throws Exception {
+        // Intentionally empty: this test holds no resources that need releasing after each test.
     }
 
     //-----------------------------------------------------------------------
