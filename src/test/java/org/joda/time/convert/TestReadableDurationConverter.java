@@ -92,7 +92,7 @@ public class TestReadableDurationConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(ReadableDuration.class, ReadableDurationConverter.INSTANCE.getSupportedType());
     }
 
