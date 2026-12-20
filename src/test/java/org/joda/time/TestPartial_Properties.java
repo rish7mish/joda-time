@@ -31,7 +31,7 @@ public class TestPartial_Properties extends TestCase {
     private static final DateTimeZone PARIS = DateTimeZone.forID("Europe/Paris");
     
     private DateTimeZone zone = null;
-    private static final DateTimeFieldType[] TYPES = new DateTimeFieldType[] {
+    private static final DateTimeFieldType[] TYPES = {
         DateTimeFieldType.hourOfDay(),
         DateTimeFieldType.minuteOfHour(),
         DateTimeFieldType.secondOfMinute(),
