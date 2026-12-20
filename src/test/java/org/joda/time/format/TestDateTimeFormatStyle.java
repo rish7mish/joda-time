@@ -235,7 +235,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_longTime() throws Exception {
+    public void testForStyle_longTime() {
         DateTimeFormatter f = DateTimeFormat.longTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("-L");
         assertSame(g, f);
