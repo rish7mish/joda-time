@@ -369,7 +369,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void test_patternForStyle() throws Exception {
+    public void test_patternForStyle() {
         String format = DateTimeFormat.patternForStyle("MF", UK);
         assertNotNull(format);
     }
