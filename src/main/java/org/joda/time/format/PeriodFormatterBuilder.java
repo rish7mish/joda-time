@@ -1074,10 +1074,9 @@ public class PeriodFormatterBuilder {
             int sourceLength = periodStr.length();
             search:
             for (int pos = position; pos < sourceLength; pos++) {
-                if (periodStr.regionMatches(true, pos, text, 0, textLength)) {
-                    if (!matchesOtherAffix(textLength, periodStr, pos)) {
-                        return pos;
-                    }
+                if (periodStr.regionMatches(true, pos, text, 0, textLength)
+                        && !matchesOtherAffix(textLength, periodStr, pos)) {
+                    return pos;
                 }
                 // Only allow number characters to be skipped in search of suffix.
                 switch (periodStr.charAt(pos)) {
