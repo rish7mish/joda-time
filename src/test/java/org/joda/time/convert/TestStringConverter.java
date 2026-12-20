@@ -106,7 +106,7 @@ public class TestStringConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testSupportedType() throws Exception {
+    public void testSupportedType() {
         assertEquals(String.class, StringConverter.INSTANCE.getSupportedType());
     }
 
