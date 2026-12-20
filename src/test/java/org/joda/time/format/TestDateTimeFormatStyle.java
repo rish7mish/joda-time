@@ -208,7 +208,7 @@ public class TestDateTimeFormatStyle extends TestCase {
         assertEquals(expect, f.withLocale(FRANCE).print(dt));
     }
 
-    public void testForStyle_mediumDateTime() throws Exception {
+    public void testForStyle_mediumDateTime() {
         DateTimeFormatter f = DateTimeFormat.mediumDateTime();
         DateTimeFormatter g = DateTimeFormat.forStyle("MM");
         assertSame(g, f);
