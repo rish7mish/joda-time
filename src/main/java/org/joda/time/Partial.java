@@ -268,7 +268,7 @@ public final class Partial
             lastUnitField = loopUnitField;
         }
         
-        iTypes = (DateTimeFieldType[]) types.clone();
+        iTypes = types.clone();
         chronology.validate(this, values);
         iValues = values.clone();
     }
