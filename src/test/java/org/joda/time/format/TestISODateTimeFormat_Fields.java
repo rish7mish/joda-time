@@ -542,7 +542,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testForFields_ordinalBased_Y() {
-        DateTimeFieldType[] fields = new DateTimeFieldType[] {
+        DateTimeFieldType[] fields = {
                 DateTimeFieldType.year(),
         };
         int[] values = {2005};
