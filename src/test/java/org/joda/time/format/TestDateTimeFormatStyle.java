@@ -262,7 +262,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_fullDate() throws Exception {
+    public void testForStyle_fullDate() {
         DateTimeFormatter f = DateTimeFormat.fullDate();
         DateTimeFormatter g = DateTimeFormat.forStyle("F-");
         assertSame(g, f);
