@@ -537,7 +537,7 @@ public class TestStringConverter extends TestCase {
         assertEquals(BuddhistChronology.getInstance(EIGHT), m.getChronology());
     }
 
-    public void testSetIntoIntervalEx_Object_Chronology1() throws Exception {
+    public void testSetIntoIntervalEx_Object_Chronology1() {
         MutableInterval m = new MutableInterval(-1000L, 1000L);
         try {
             StringConverter.INSTANCE.setInto(m, "", null);
