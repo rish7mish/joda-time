@@ -1122,7 +1122,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
 
     //-----------------------------------------------------------------------
     public void testForFields_datetime_DM() {
-        DateTimeFieldType[] fields = new DateTimeFieldType[] {
+        DateTimeFieldType[] fields = {
                 DateTimeFieldType.dayOfMonth(),
                 DateTimeFieldType.minuteOfHour(),
         };
