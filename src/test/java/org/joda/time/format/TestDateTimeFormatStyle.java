@@ -182,7 +182,7 @@ public class TestDateTimeFormatStyle extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testForStyle_mediumDate() throws Exception {
+    public void testForStyle_mediumDate() {
         DateTimeFormatter f = DateTimeFormat.mediumDate();
         DateTimeFormatter g = DateTimeFormat.forStyle("M-");
         assertSame(g, f);
