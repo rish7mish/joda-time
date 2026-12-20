@@ -309,7 +309,7 @@ public class TestOffsetDateTimeField extends TestCase {
 
     public void test_set_RP_int_intarray_int() {
         OffsetDateTimeField field = new MockOffsetDateTimeField();
-        int[] values = new int[] {10, 20, 30, 40};
+        int[] values = {10, 20, 30, 40};
         int[] expected = new int[] {10, 20, 30, 40};
         int[] result = field.set(new TimeOfDay(), 2, values, 30);
         assertEquals(true, Arrays.equals(result, expected));
