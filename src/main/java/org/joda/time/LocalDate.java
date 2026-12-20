@@ -469,7 +469,7 @@ public final class LocalDate
         if (iChronology == null) {
             return new LocalDate(iLocalMillis, ISOChronology.getInstanceUTC());
         }
-        if (DateTimeZone.UTC.equals(iChronology.getZone()) == false) {
+        if (!DateTimeZone.UTC.equals(iChronology.getZone())) {
             return new LocalDate(iLocalMillis, iChronology.withUTC());
         }
         return this;
