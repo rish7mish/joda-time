@@ -134,7 +134,7 @@ public class TestNullConverter extends TestCase {
         assertEquals(ISO, NullConverter.INSTANCE.getChronology(null, (DateTimeZone) null));
     }
 
-    public void testGetChronology_Object_Chronology() throws Exception {
+    public void testGetChronology_Object_Chronology() {
         assertEquals(JULIAN, NullConverter.INSTANCE.getChronology(null, JULIAN));
         assertEquals(ISO, NullConverter.INSTANCE.getChronology(null, (Chronology) null));
     }
