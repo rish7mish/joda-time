@@ -91,7 +91,7 @@ public class TestReadableIntervalConverter extends TestCase {
     }
 
     //-----------------------------------------------------------------------
-    public void testGetDurationMillis_Object() throws Exception {
+    public void testGetDurationMillis_Object() {
         Interval i = new Interval(100L, 223L);
         assertEquals(123L, ReadableIntervalConverter.INSTANCE.getDurationMillis(i));
     }
