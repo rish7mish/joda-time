@@ -44,7 +44,6 @@ public class TestPeriodFormatterBuilder extends TestCase {
     private static final String NULL_STRING = null;
     private static final String[] NULL_STRING_ARRAY = null;
 
-    //private static final DateTimeZone PARIS = DateTimeZone.forID("Europe/Paris");
     private static final DateTimeZone LONDON = DateTimeZone.forID("Europe/London");
 
     long y2002days = 365 + 365 + 366 + 365 + 365 + 365 + 366 + 365 + 365 + 365 + 
