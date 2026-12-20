@@ -1096,7 +1096,7 @@ public class TestISODateTimeFormat_Fields extends TestCase {
                 DateTimeFieldType.year(),
                 DateTimeFieldType.hourOfDay(),
         };
-        int[] values = new int[] {2005, 12};
+        int[] values = {2005, 12};
         List types = new ArrayList(Arrays.asList(fields));
         DateTimeFormatter f = ISODateTimeFormat.forFields(types, true, false);
         assertEquals("2005T12", f.print(new Partial(fields, values)));
