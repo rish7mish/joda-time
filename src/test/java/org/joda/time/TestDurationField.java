@@ -45,6 +45,7 @@ public class TestDurationField extends TestCase {
 
     @Override
     protected void tearDown() throws Exception {
+        // Intentionally empty: this test creates no shared resources that need cleanup.
     }
 
     //-----------------------------------------------------------------------
