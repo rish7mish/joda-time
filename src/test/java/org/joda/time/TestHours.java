@@ -47,6 +47,7 @@ public class TestHours extends TestCase {
 
     @Override
     protected void setUp() throws Exception {
+        // Nothing to set up: each test in this class builds its own Hours values.
     }
 
     @Override
