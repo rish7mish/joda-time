@@ -118,6 +118,7 @@ public class TestDateTimeUtils extends TestCase {
             }
             @Override
             public void refresh() {
+                // no-op: policy reloading is not needed for this test policy
             }
         };
     }
